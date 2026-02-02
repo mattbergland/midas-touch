@@ -1,0 +1,5131 @@
+{
+  "years": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "investors": [
+    {
+      "id": "jim-goetz",
+      "name": "Jim Goetz",
+      "currentFirm": "Sequoia Capital",
+      "firms": [
+        "Sequoia Capital"
+      ],
+      "notableDeals": [
+        "WhatsApp",
+        "YouTube",
+        "LinkedIn"
+      ],
+      "rankings": {
+        "2015": 1,
+        "2016": 1,
+        "2017": 1,
+        "2018": 3,
+        "2019": 4,
+        "2020": 38
+      },
+      "bio": "Jim Goetz led Sequoia's investment in WhatsApp, which was acquired by Facebook for $19 billion.",
+      "image": "https://ui-avatars.com/api/?name=Jim+Goetz&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/goetzjim"
+    },
+    {
+      "id": "neil-shen",
+      "name": "Neil Shen",
+      "currentFirm": "HongShan",
+      "firms": [
+        "Sequoia Capital China",
+        "Sequoia Capital",
+        "Sequoia China",
+        "HongShan"
+      ],
+      "notableDeals": [
+        "ByteDance",
+        "Meituan",
+        "Pinduoduo",
+        "JD.com"
+      ],
+      "rankings": {
+        "2015": 8,
+        "2016": 7,
+        "2017": 11,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 2,
+        "2022": 3,
+        "2023": 1,
+        "2024": 3,
+        "2025": 4
+      },
+      "bio": "Neil Shen is the founding partner of HongShan (formerly Sequoia China). He's backed ByteDance and Meituan.",
+      "image": "https://ui-avatars.com/api/?name=Neil+Shen&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/neilshen"
+    },
+    {
+      "id": "alfred-lin",
+      "name": "Alfred Lin",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [
+        "Airbnb",
+        "DoorDash",
+        "Instacart"
+      ],
+      "rankings": {
+        "2015": 29,
+        "2016": 43,
+        "2017": 22,
+        "2018": 32,
+        "2019": 18,
+        "2020": 32,
+        "2021": 1,
+        "2022": 7,
+        "2023": 3,
+        "2024": 1,
+        "2025": 1
+      },
+      "bio": "Alfred Lin is a partner at Sequoia Capital, known for his early investments in Airbnb, DoorDash, and Instacart.",
+      "image": "https://ui-avatars.com/api/?name=Alfred+Lin&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/linalfred"
+    },
+    {
+      "id": "chris-dixon",
+      "name": "Chris Dixon",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [
+        "Coinbase",
+        "Oculus",
+        "Pinterest",
+        "Kickstarter"
+      ],
+      "rankings": {
+        "2017": 64,
+        "2018": 99,
+        "2019": 66,
+        "2020": 29,
+        "2021": 7,
+        "2022": 1,
+        "2023": 25,
+        "2024": 6,
+        "2025": 10
+      },
+      "bio": "Chris Dixon leads crypto investments at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Chris+Dixon&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/cdixon"
+    },
+    {
+      "id": "peter-fenton",
+      "name": "Peter Fenton",
+      "currentFirm": "Benchmark",
+      "firms": [
+        "Benchmark",
+        "Benchmark Capital"
+      ],
+      "notableDeals": [
+        "Twitter",
+        "Yelp",
+        "Docker",
+        "Discord"
+      ],
+      "rankings": {
+        "2015": 2,
+        "2016": 4,
+        "2017": 3,
+        "2018": 7,
+        "2019": 2,
+        "2020": 25,
+        "2021": 96,
+        "2022": 97,
+        "2023": 24,
+        "2024": 19,
+        "2025": 56
+      },
+      "bio": "Peter Fenton is a general partner at Benchmark, known for investments in Twitter, Yelp, and Discord.",
+      "image": "https://ui-avatars.com/api/?name=Peter+Fenton&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/peter-fenton-b7a4794"
+    },
+    {
+      "id": "chris-sacca",
+      "name": "Chris Sacca",
+      "currentFirm": "Lowercase Capital",
+      "firms": [
+        "Lowercase Capital"
+      ],
+      "notableDeals": [
+        "Twitter",
+        "Uber",
+        "Instagram",
+        "Kickstarter"
+      ],
+      "rankings": {
+        "2015": 3,
+        "2016": 3,
+        "2017": 2
+      },
+      "bio": "Chris Sacca founded Lowercase Capital and made legendary early bets on Twitter, Uber, and Instagram.",
+      "image": "https://ui-avatars.com/api/?name=Chris+Sacca&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/chrissacca"
+    },
+    {
+      "id": "steve-anderson",
+      "name": "Steve Anderson",
+      "currentFirm": "Baseline Ventures",
+      "firms": [
+        "Baseline Ventures"
+      ],
+      "notableDeals": [
+        "Instagram",
+        "Twitter",
+        "Heroku"
+      ],
+      "rankings": {
+        "2015": 5,
+        "2016": 2,
+        "2017": 4,
+        "2018": 27,
+        "2019": 60,
+        "2020": 60
+      },
+      "bio": "Steve Anderson is a venture capitalist at Baseline Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Steve+Anderson&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/steveanderson"
+    },
+    {
+      "id": "bill-gurley",
+      "name": "Bill Gurley",
+      "currentFirm": "Benchmark",
+      "firms": [
+        "Benchmark",
+        "Benchmark Capital"
+      ],
+      "notableDeals": [
+        "Uber",
+        "Zillow",
+        "OpenTable",
+        "Grubhub"
+      ],
+      "rankings": {
+        "2015": 9,
+        "2016": 8,
+        "2017": 7,
+        "2018": 2,
+        "2019": 3,
+        "2020": 7,
+        "2021": 20,
+        "2022": 24,
+        "2023": 47,
+        "2024": 53
+      },
+      "bio": "Bill Gurley is a legendary investor at Benchmark, best known for his early investment in Uber.",
+      "image": "https://ui-avatars.com/api/?name=Bill+Gurley&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/billgurley"
+    },
+    {
+      "id": "reid-hoffman",
+      "name": "Reid Hoffman",
+      "currentFirm": "Greylock Partners",
+      "firms": [
+        "Greylock Partners",
+        "LinkedIn",
+        "Greylock"
+      ],
+      "notableDeals": [
+        "LinkedIn",
+        "Facebook",
+        "Airbnb",
+        "Aurora"
+      ],
+      "rankings": {
+        "2015": 33,
+        "2016": 18,
+        "2017": 86,
+        "2018": 100,
+        "2021": 22,
+        "2022": 40,
+        "2023": 14,
+        "2024": 8,
+        "2025": 2
+      },
+      "bio": "Reid Hoffman co-founded LinkedIn and is a partner at Greylock. He's part of the PayPal Mafia.",
+      "image": "https://ui-avatars.com/api/?name=Reid+Hoffman&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/reidhoffman"
+    },
+    {
+      "id": "andrew-braccia",
+      "name": "Andrew Braccia",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 56,
+        "2016": 56,
+        "2017": 61,
+        "2018": 51,
+        "2019": 78,
+        "2020": 2,
+        "2021": 50,
+        "2022": 73,
+        "2023": 51,
+        "2024": 38
+      },
+      "bio": "Andrew Braccia is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Andrew+Braccia&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/andrewbraccia"
+    },
+    {
+      "id": "micky-malka",
+      "name": "Micky Malka",
+      "currentFirm": "Ribbit Capital",
+      "firms": [
+        "Ribbit Capital"
+      ],
+      "notableDeals": [
+        "Coinbase",
+        "Robinhood",
+        "Nubank",
+        "Revolut"
+      ],
+      "rankings": {
+        "2021": 58,
+        "2022": 2,
+        "2023": 2,
+        "2024": 2,
+        "2025": 5
+      },
+      "bio": "Micky Malka founded Ribbit Capital, focusing exclusively on fintech.",
+      "image": "https://ui-avatars.com/api/?name=Micky+Malka&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/meyermalka"
+    },
+    {
+      "id": "peter-thiel",
+      "name": "Peter Thiel",
+      "currentFirm": "Founders Fund",
+      "firms": [
+        "Founders Fund"
+      ],
+      "notableDeals": [
+        "Facebook",
+        "SpaceX",
+        "Palantir",
+        "Stripe"
+      ],
+      "rankings": {
+        "2015": 12,
+        "2016": 10,
+        "2017": 12,
+        "2018": 67,
+        "2019": 39,
+        "2020": 43,
+        "2021": 16,
+        "2022": 10,
+        "2023": 36,
+        "2024": 12,
+        "2025": 3
+      },
+      "bio": "Peter Thiel co-founded PayPal and Palantir, and was the first outside investor in Facebook.",
+      "image": "https://ui-avatars.com/api/?name=Peter+Thiel&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/peterthiel"
+    },
+    {
+      "id": "roelof-botha",
+      "name": "Roelof Botha",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [
+        "YouTube",
+        "Instagram",
+        "Square",
+        "MongoDB"
+      ],
+      "rankings": {
+        "2015": 21,
+        "2016": 28,
+        "2017": 31,
+        "2018": 14,
+        "2019": 23,
+        "2020": 3,
+        "2021": 9,
+        "2022": 36,
+        "2023": 27,
+        "2024": 11,
+        "2025": 13
+      },
+      "bio": "Roelof Botha is a partner at Sequoia Capital and former CFO of PayPal.",
+      "image": "https://ui-avatars.com/api/?name=Roelof+Botha&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/roelofbotha"
+    },
+    {
+      "id": "hans-tung",
+      "name": "Hans Tung",
+      "currentFirm": "Notable Capital",
+      "firms": [
+        "GGV Capital",
+        "Notable Capital"
+      ],
+      "notableDeals": [
+        "Xiaomi",
+        "Airbnb",
+        "Wish",
+        "Slack"
+      ],
+      "rankings": {
+        "2015": 39,
+        "2016": 21,
+        "2017": 19,
+        "2018": 20,
+        "2019": 7,
+        "2020": 10,
+        "2021": 3,
+        "2022": 6,
+        "2023": 10,
+        "2024": 57,
+        "2025": 98
+      },
+      "bio": "Hans Tung is a venture capitalist at GGV Capital.",
+      "image": "https://ui-avatars.com/api/?name=Hans+Tung&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/hanstung"
+    },
+    {
+      "id": "josh-kopelman",
+      "name": "Josh Kopelman",
+      "currentFirm": "First Round",
+      "firms": [
+        "First Round Capital",
+        "First Round"
+      ],
+      "notableDeals": [
+        "Uber",
+        "Square",
+        "Roblox",
+        "Notion"
+      ],
+      "rankings": {
+        "2015": 4,
+        "2016": 6,
+        "2017": 29,
+        "2018": 19,
+        "2019": 38,
+        "2020": 77,
+        "2021": 99,
+        "2022": 99,
+        "2023": 99,
+        "2024": 99,
+        "2025": 89
+      },
+      "bio": "Josh Kopelman is a venture capitalist at First Round Capital.",
+      "image": "https://ui-avatars.com/api/?name=Josh+Kopelman&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/jkopelman"
+    },
+    {
+      "id": "navin-chaddha",
+      "name": "Navin Chaddha",
+      "currentFirm": "Mayfield",
+      "firms": [
+        "Mayfield Fund",
+        "Mayfield"
+      ],
+      "notableDeals": [
+        "Poshmark",
+        "HashiCorp",
+        "Lyft"
+      ],
+      "rankings": {
+        "2015": 44,
+        "2016": 45,
+        "2017": 68,
+        "2018": 79,
+        "2019": 89,
+        "2020": 5,
+        "2021": 11,
+        "2022": 5,
+        "2023": 5,
+        "2024": 4,
+        "2025": 20
+      },
+      "bio": "Navin Chaddha is a venture capitalist at Mayfield Fund.",
+      "image": "https://ui-avatars.com/api/?name=Navin+Chaddha&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/navinchaddha"
+    },
+    {
+      "id": "carl-gordon",
+      "name": "Carl Gordon",
+      "currentFirm": "OrbiMed Advisors",
+      "firms": [
+        "OrbiMed",
+        "OrbiMed Advisors"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 46,
+        "2016": 94,
+        "2017": 8,
+        "2018": 4,
+        "2019": 14,
+        "2020": 75
+      },
+      "bio": "Carl Gordon is a venture capitalist at OrbiMed.",
+      "image": "https://ui-avatars.com/api/?name=Carl+Gordon&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/carlgordon"
+    },
+    {
+      "id": "richard-liu",
+      "name": "Richard Liu",
+      "currentFirm": "5Y Capital",
+      "firms": [
+        "Morningside Group",
+        "5Y Capital"
+      ],
+      "notableDeals": [
+        "Xiaomi",
+        "Kuaishou"
+      ],
+      "rankings": {
+        "2015": 63,
+        "2016": 84,
+        "2017": 91,
+        "2018": 97,
+        "2020": 6,
+        "2021": 4,
+        "2022": 4,
+        "2023": 4,
+        "2024": 13,
+        "2025": 12
+      },
+      "bio": "Richard Liu is a venture capitalist at Morningside Group.",
+      "image": "https://ui-avatars.com/api/?name=Richard+Liu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/richardliu5y"
+    },
+    {
+      "id": "benjamin-horowitz",
+      "name": "Benjamin Horowitz",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 4
+      },
+      "bio": "Benjamin Horowitz is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Benjamin+Horowitz&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/benhorowitz"
+    },
+    {
+      "id": "mary-meeker",
+      "name": "Mary Meeker",
+      "currentFirm": "Bond Capital",
+      "firms": [
+        "Kleiner Perkins Caufield & Byers",
+        "Bond Capital"
+      ],
+      "notableDeals": [
+        "Facebook",
+        "Spotify",
+        "Airbnb",
+        "Slack"
+      ],
+      "rankings": {
+        "2015": 15,
+        "2016": 5,
+        "2017": 6,
+        "2018": 6,
+        "2019": 8,
+        "2020": 8,
+        "2021": 98,
+        "2022": 29,
+        "2023": 85,
+        "2024": 49,
+        "2025": 49
+      },
+      "bio": "Mary Meeker, known as the 'Queen of the Internet,' is famous for her annual Internet Trends report.",
+      "image": "https://ui-avatars.com/api/?name=Mary+Meeker&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/marymeeker"
+    },
+    {
+      "id": "brian-singerman",
+      "name": "Brian Singerman",
+      "currentFirm": "Founders Fund",
+      "firms": [
+        "Founders Fund"
+      ],
+      "notableDeals": [
+        "Stemcentrx",
+        "Airbnb",
+        "Oscar Health"
+      ],
+      "rankings": {
+        "2015": 40,
+        "2016": 35,
+        "2017": 5,
+        "2018": 10,
+        "2019": 28,
+        "2020": 22,
+        "2021": 25,
+        "2022": 43,
+        "2023": 88,
+        "2024": 80,
+        "2025": 84
+      },
+      "bio": "Brian Singerman is a venture capitalist at Founders Fund.",
+      "image": "https://ui-avatars.com/api/?name=Brian+Singerman&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/briansingerman"
+    },
+    {
+      "id": "robert-nelsen",
+      "name": "Robert Nelsen",
+      "currentFirm": "ARCH Venture Partners",
+      "firms": [
+        "ARCH Venture Partners"
+      ],
+      "notableDeals": [
+        "Illumina",
+        "Grail",
+        "Moderna"
+      ],
+      "rankings": {
+        "2015": 47,
+        "2016": 16,
+        "2017": 16,
+        "2018": 5,
+        "2019": 33,
+        "2020": 28,
+        "2021": 48,
+        "2022": 72,
+        "2023": 95,
+        "2024": 89,
+        "2025": 92
+      },
+      "bio": "Robert Nelsen is a venture capitalist at ARCH Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Robert+Nelsen&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/robertnelsen"
+    },
+    {
+      "id": "satish-dharmaraj",
+      "name": "Satish Dharmaraj",
+      "currentFirm": "Redpoint Ventures",
+      "firms": [
+        "Redpoint Ventures"
+      ],
+      "notableDeals": [
+        "Snowflake",
+        "Twilio",
+        "Stripe"
+      ],
+      "rankings": {
+        "2015": 76,
+        "2016": 86,
+        "2017": 92,
+        "2018": 94,
+        "2019": 100,
+        "2020": 97,
+        "2021": 6,
+        "2022": 16,
+        "2023": 15,
+        "2024": 5,
+        "2025": 14
+      },
+      "bio": "Satish Dharmaraj is a partner at Redpoint Ventures. His investment in Snowflake catapulted him up the Midas List.",
+      "image": "https://ui-avatars.com/api/?name=Satish+Dharmaraj&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/satishdharmaraj"
+    },
+    {
+      "id": "jp-gan",
+      "name": "JP Gan",
+      "currentFirm": "INCE Capital",
+      "firms": [
+        "Qiming Venture Partners",
+        "INCE Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 8,
+        "2019": 5,
+        "2020": 13,
+        "2021": 24,
+        "2022": 94
+      },
+      "bio": "JP Gan is a venture capitalist at Qiming Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=JP+Gan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true
+    },
+    {
+      "id": "mike-speiser",
+      "name": "Mike Speiser",
+      "currentFirm": "Sutter Hill Ventures",
+      "firms": [
+        "Sutter Hill Ventures"
+      ],
+      "notableDeals": [
+        "Snowflake",
+        "Pure Storage"
+      ],
+      "rankings": {
+        "2021": 5,
+        "2022": 35,
+        "2023": 13,
+        "2024": 17,
+        "2025": 11
+      },
+      "bio": "Mike Speiser is a managing director at Sutter Hill Ventures, known for incubating Snowflake.",
+      "image": "https://ui-avatars.com/api/?name=Mike+Speiser&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/mikespeiser"
+    },
+    {
+      "id": "douglas-leone",
+      "name": "Douglas Leone",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [
+        "ServiceNow",
+        "Nubank",
+        "Palo Alto Networks"
+      ],
+      "rankings": {
+        "2015": 6,
+        "2017": 9,
+        "2019": 29,
+        "2021": 28,
+        "2022": 20,
+        "2023": 31,
+        "2024": 22,
+        "2025": 7
+      },
+      "bio": "Douglas Leone is a managing partner at Sequoia Capital with over 30 years of experience.",
+      "image": "https://ui-avatars.com/api/?name=Douglas+Leone&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/douglas-leone-a2714"
+    },
+    {
+      "id": "kathy-xu",
+      "name": "Kathy Xu",
+      "currentFirm": "Capital Today",
+      "firms": [
+        "Capital Today"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 35,
+        "2016": 36,
+        "2017": 34,
+        "2018": 31,
+        "2019": 6,
+        "2020": 14,
+        "2021": 41,
+        "2022": 55,
+        "2023": 63,
+        "2025": 66
+      },
+      "bio": "Kathy Xu is a venture capitalist at Capital Today.",
+      "image": "https://ui-avatars.com/api/?name=Kathy+Xu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true
+    },
+    {
+      "id": "vinod-khosla",
+      "name": "Vinod Khosla",
+      "currentFirm": "Khosla Ventures",
+      "firms": [
+        "Khosla Ventures"
+      ],
+      "notableDeals": [
+        "OpenAI",
+        "Square",
+        "Stripe",
+        "DoorDash"
+      ],
+      "rankings": {
+        "2015": 45,
+        "2016": 44,
+        "2017": 45,
+        "2018": 35,
+        "2019": 77,
+        "2020": 59,
+        "2021": 40,
+        "2022": 67,
+        "2023": 81,
+        "2024": 9,
+        "2025": 6
+      },
+      "bio": "Vinod Khosla co-founded Sun Microsystems and founded Khosla Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Vinod+Khosla&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/vinodkhosla"
+    },
+    {
+      "id": "garry-tan",
+      "name": "Garry Tan",
+      "currentFirm": "Y Combinator",
+      "firms": [
+        "Initialized Capital",
+        "Y Combinator"
+      ],
+      "notableDeals": [
+        "Coinbase",
+        "Instacart",
+        "Flexport"
+      ],
+      "rankings": {
+        "2019": 21,
+        "2020": 72,
+        "2021": 35,
+        "2022": 28,
+        "2023": 6
+      },
+      "bio": "Garry Tan is the President and CEO of Y Combinator.",
+      "image": "https://ui-avatars.com/api/?name=Garry+Tan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/garrytan"
+    },
+    {
+      "id": "paul-madera",
+      "name": "Paul Madera",
+      "currentFirm": "Meritech Capital Partners",
+      "firms": [
+        "Meritech Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 7,
+        "2016": 12,
+        "2017": 14
+      },
+      "bio": "Paul Madera is a venture capitalist at Meritech Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Paul+Madera&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/paulmadera"
+    },
+    {
+      "id": "fred-wilson",
+      "name": "Fred Wilson",
+      "currentFirm": "Union Square Ventures",
+      "firms": [
+        "Union Square Ventures"
+      ],
+      "notableDeals": [
+        "Twitter",
+        "Tumblr",
+        "Etsy",
+        "Coinbase",
+        "Kickstarter"
+      ],
+      "rankings": {
+        "2015": 18,
+        "2016": 29,
+        "2017": 40,
+        "2018": 63,
+        "2020": 57,
+        "2021": 57,
+        "2022": 57,
+        "2023": 9,
+        "2024": 7,
+        "2025": 9
+      },
+      "bio": "Fred Wilson is a co-founder of Union Square Ventures and one of the most respected voices in venture capital.",
+      "image": "https://ui-avatars.com/api/?name=Fred+Wilson&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/fredwilson"
+    },
+    {
+      "id": "zhen-zhang",
+      "name": "Zhen Zhang",
+      "currentFirm": "Gaorong Capital",
+      "firms": [
+        "Gaorong Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 20,
+        "2020": 18,
+        "2021": 8,
+        "2022": 14,
+        "2023": 7,
+        "2024": 66
+      },
+      "bio": "Zhen Zhang is a venture capitalist at Gaorong Capital.",
+      "image": "https://ui-avatars.com/api/?name=Zhen+Zhang&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/zhenzhang"
+    },
+    {
+      "id": "lee-fixel",
+      "name": "Lee Fixel",
+      "currentFirm": "Addition",
+      "firms": [
+        "Tiger Global Management",
+        "Addition"
+      ],
+      "notableDeals": [
+        "Flipkart",
+        "Spotify",
+        "Peloton",
+        "Stripe"
+      ],
+      "rankings": {
+        "2015": 42,
+        "2016": 53,
+        "2017": 51,
+        "2018": 43,
+        "2019": 16,
+        "2020": 16,
+        "2021": 10,
+        "2022": 13,
+        "2023": 8,
+        "2024": 39,
+        "2025": 76
+      },
+      "bio": "Lee Fixel is a venture capitalist at Tiger Global Management.",
+      "image": "https://ui-avatars.com/api/?name=Lee+Fixel&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/leefixel"
+    },
+    {
+      "id": "hemant-taneja",
+      "name": "Hemant Taneja",
+      "currentFirm": "General Catalyst",
+      "firms": [
+        "General Catalyst"
+      ],
+      "notableDeals": [
+        "Stripe",
+        "Snap",
+        "Airbnb",
+        "Applied Intuition"
+      ],
+      "rankings": {
+        "2015": 60,
+        "2016": 63,
+        "2017": 95,
+        "2018": 47,
+        "2019": 32,
+        "2020": 31,
+        "2021": 32,
+        "2022": 23,
+        "2023": 50,
+        "2024": 10,
+        "2025": 8
+      },
+      "bio": "Hemant Taneja is CEO and Managing Director of General Catalyst.",
+      "image": "https://ui-avatars.com/api/?name=Hemant+Taneja&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/hemanttaneja"
+    },
+    {
+      "id": "keith-rabois",
+      "name": "Keith Rabois",
+      "currentFirm": "Khosla Ventures",
+      "firms": [
+        "Founders Fund",
+        "Khosla Ventures"
+      ],
+      "notableDeals": [
+        "DoorDash",
+        "Affirm",
+        "Ramp",
+        "OpenDoor"
+      ],
+      "rankings": {
+        "2021": 37,
+        "2022": 8,
+        "2023": 33,
+        "2024": 26,
+        "2025": 17
+      },
+      "bio": "Keith Rabois is a partner at Khosla Ventures and member of the PayPal Mafia.",
+      "image": "https://ui-avatars.com/api/?name=Keith+Rabois&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/keithrabois"
+    },
+    {
+      "id": "neeraj-agrawal",
+      "name": "Neeraj Agrawal",
+      "currentFirm": "Battery Ventures",
+      "firms": [
+        "Battery Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 37,
+        "2016": 25,
+        "2017": 17,
+        "2018": 21,
+        "2019": 9,
+        "2020": 23,
+        "2021": 44
+      },
+      "bio": "Neeraj Agrawal is a venture capitalist at Battery Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Neeraj+Agrawal&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/neerajagrawal"
+    },
+    {
+      "id": "eric-paley",
+      "name": "Eric Paley",
+      "currentFirm": "Founder Collective",
+      "firms": [
+        "Founder Collective"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 59,
+        "2016": 50,
+        "2017": 39,
+        "2018": 11,
+        "2019": 10,
+        "2020": 9,
+        "2021": 39,
+        "2022": 38,
+        "2023": 38,
+        "2024": 43,
+        "2025": 39
+      },
+      "bio": "Eric Paley is a venture capitalist at Founder Collective.",
+      "image": "https://ui-avatars.com/api/?name=Eric+Paley&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/ericpaley"
+    },
+    {
+      "id": "doug-leone",
+      "name": "Doug Leone",
+      "currentFirm": "Sequoia Capital",
+      "firms": [
+        "Sequoia Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2016": 9,
+        "2018": 9,
+        "2020": 12
+      },
+      "bio": "Doug Leone is a venture capitalist at Sequoia Capital.",
+      "image": "https://ui-avatars.com/api/?name=Doug+Leone&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true
+    },
+    {
+      "id": "neil-mehta",
+      "name": "Neil Mehta",
+      "currentFirm": "Greenoaks Capital",
+      "firms": [
+        "Greenoaks Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 9,
+        "2023": 49,
+        "2024": 54,
+        "2025": 38
+      },
+      "bio": "Neil Mehta is a venture capitalist at Greenoaks Capital.",
+      "image": "https://ui-avatars.com/api/?name=Neil+Mehta&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/neilmehta"
+    },
+    {
+      "id": "jenny-lee",
+      "name": "Jenny Lee",
+      "currentFirm": "Granite Asia",
+      "firms": [
+        "GGV Capital",
+        "Granite Asia"
+      ],
+      "notableDeals": [
+        "Xiaomi",
+        "ByteDance",
+        "Grab"
+      ],
+      "rankings": {
+        "2015": 10,
+        "2016": 39,
+        "2017": 38,
+        "2018": 73,
+        "2019": 19,
+        "2020": 35,
+        "2021": 33,
+        "2022": 49,
+        "2023": 57,
+        "2024": 46,
+        "2025": 75
+      },
+      "bio": "Jenny Lee is a venture capitalist at GGV Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jenny+Lee&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true
+    },
+    {
+      "id": "jim-breyer",
+      "name": "Jim Breyer",
+      "currentFirm": "Breyer Capital",
+      "firms": [
+        "Breyer Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 13,
+        "2016": 11,
+        "2017": 10,
+        "2018": 39,
+        "2019": 45,
+        "2020": 44,
+        "2022": 100,
+        "2024": 100
+      },
+      "bio": "Jim Breyer is a venture capitalist at Breyer Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jim+Breyer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": true,
+      "linkedin": "https://www.linkedin.com/in/jimbreyer"
+    },
+    {
+      "id": "scott-sandell",
+      "name": "Scott Sandell",
+      "currentFirm": "New Enterprise Associates",
+      "firms": [
+        "New Enterprise Associates"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 11,
+        "2016": 14,
+        "2017": 24,
+        "2018": 16,
+        "2019": 24,
+        "2020": 26,
+        "2021": 54,
+        "2022": 60,
+        "2023": 75,
+        "2024": 63,
+        "2025": 95
+      },
+      "bio": "Scott Sandell is a venture capitalist at New Enterprise Associates.",
+      "image": "https://ui-avatars.com/api/?name=Scott+Sandell&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/scottsandell"
+    },
+    {
+      "id": "rob-hayes",
+      "name": "Rob Hayes",
+      "currentFirm": "First Round Capital",
+      "firms": [
+        "First Round Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 41,
+        "2016": 27,
+        "2017": 21,
+        "2018": 17,
+        "2019": 15,
+        "2020": 11
+      },
+      "bio": "Rob Hayes is a venture capitalist at First Round Capital.",
+      "image": "https://ui-avatars.com/api/?name=Rob+Hayes&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/robhayes"
+    },
+    {
+      "id": "xiao-ping-xu",
+      "name": "Xiao Ping Xu",
+      "currentFirm": "ZhenFund",
+      "firms": [
+        "ZhenFund"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 11
+      },
+      "bio": "Xiao Ping Xu is a venture capitalist at ZhenFund.",
+      "image": "https://ui-avatars.com/api/?name=Xiao+Ping+Xu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-frankel",
+      "name": "David Frankel",
+      "currentFirm": "Founder Collective",
+      "firms": [
+        "Founder Collective"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 11,
+        "2023": 11,
+        "2024": 15,
+        "2025": 27
+      },
+      "bio": "David Frankel is a venture capitalist at Founder Collective.",
+      "image": "https://ui-avatars.com/api/?name=David+Frankel&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/davidfrankel"
+    },
+    {
+      "id": "mike-maples",
+      "name": "Mike Maples",
+      "currentFirm": "Floodgate",
+      "firms": [
+        "Floodgate"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 14,
+        "2016": 19,
+        "2017": 20,
+        "2018": 12
+      },
+      "bio": "Mike Maples is a venture capitalist at Floodgate.",
+      "image": "https://ui-avatars.com/api/?name=Mike+Maples&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/mikemaples"
+    },
+    {
+      "id": "sameer-gandhi",
+      "name": "Sameer Gandhi",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 36,
+        "2016": 13,
+        "2017": 23,
+        "2018": 30,
+        "2019": 27,
+        "2020": 15,
+        "2021": 12,
+        "2022": 21,
+        "2023": 12,
+        "2024": 34
+      },
+      "bio": "Sameer Gandhi is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Sameer+Gandhi&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/sameergandhi"
+    },
+    {
+      "id": "james-mi",
+      "name": "James Mi",
+      "currentFirm": "Lightspeed Venture Partners",
+      "firms": [
+        "Lightspeed China Partners",
+        "Lightspeed Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 12,
+        "2020": 21
+      },
+      "bio": "James Mi is a venture capitalist at Lightspeed China Partners.",
+      "image": "https://ui-avatars.com/api/?name=James+Mi&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "anna-fang",
+      "name": "Anna Fang",
+      "currentFirm": "ZhenFund",
+      "firms": [
+        "ZhenFund"
+      ],
+      "notableDeals": [
+        "Mobike",
+        "Meicai"
+      ],
+      "rankings": {
+        "2019": 88,
+        "2020": 87,
+        "2021": 26,
+        "2022": 12,
+        "2023": 28,
+        "2024": 62,
+        "2025": 62
+      },
+      "bio": "Anna Fang is a venture capitalist at ZhenFund.",
+      "image": "https://ui-avatars.com/api/?name=Anna+Fang&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/annafang"
+    },
+    {
+      "id": "xiaojun-li",
+      "name": "Xiaojun Li",
+      "currentFirm": "IDG Capital",
+      "firms": [
+        "IDG Capital Partners",
+        "IDG Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 43,
+        "2016": 46,
+        "2017": 13,
+        "2018": 23,
+        "2019": 17,
+        "2020": 19,
+        "2022": 78,
+        "2023": 74,
+        "2024": 82,
+        "2025": 71
+      },
+      "bio": "Xiaojun Li is a venture capitalist at IDG Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Xiaojun+Li&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeff-jordan",
+      "name": "Jeff Jordan",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 70,
+        "2016": 95,
+        "2017": 18,
+        "2019": 41,
+        "2020": 100,
+        "2021": 13,
+        "2022": 42,
+        "2023": 56,
+        "2024": 56
+      },
+      "bio": "Jeff Jordan is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Jeff+Jordan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/jeffjordan"
+    },
+    {
+      "id": "kui-zhou",
+      "name": "Kui Zhou",
+      "currentFirm": "Sequoia Capital China",
+      "firms": [
+        "Sequoia Capital China",
+        "Sequoia Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 25,
+        "2018": 13,
+        "2019": 42,
+        "2020": 38,
+        "2021": 47
+      },
+      "bio": "Kui Zhou is a venture capitalist at Sequoia Capital China.",
+      "image": "https://ui-avatars.com/api/?name=Kui+Zhou&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "scott-shleifer",
+      "name": "Scott Shleifer",
+      "currentFirm": "Tiger Global Management",
+      "firms": [
+        "Tiger Global Management"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 68,
+        "2019": 13,
+        "2021": 17,
+        "2022": 18,
+        "2023": 20
+      },
+      "bio": "Scott Shleifer is a venture capitalist at Tiger Global Management.",
+      "image": "https://ui-avatars.com/api/?name=Scott+Shleifer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/scottshleifer"
+    },
+    {
+      "id": "randy-glein",
+      "name": "Randy Glein",
+      "currentFirm": "DFJ Growth",
+      "firms": [
+        "DFJ Growth",
+        "Draper Fisher Jurvetson"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 53,
+        "2018": 84,
+        "2019": 84,
+        "2024": 14,
+        "2025": 25
+      },
+      "bio": "Randy Glein is a venture capitalist at DFJ Growth.",
+      "image": "https://ui-avatars.com/api/?name=Randy+Glein&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jan-hammer",
+      "name": "Jan Hammer",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [
+        "Robinhood",
+        "Figma",
+        "Discord"
+      ],
+      "rankings": {
+        "2017": 100,
+        "2018": 96,
+        "2019": 37,
+        "2020": 47,
+        "2021": 14,
+        "2022": 17,
+        "2023": 18,
+        "2024": 58,
+        "2025": 50
+      },
+      "bio": "Jan Hammer is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Jan+Hammer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/janhammer"
+    },
+    {
+      "id": "marc-andreessen",
+      "name": "Marc Andreessen",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [
+        "Facebook",
+        "Twitter",
+        "Airbnb",
+        "Coinbase",
+        "GitHub"
+      ],
+      "rankings": {
+        "2015": 19,
+        "2016": 15,
+        "2017": 27,
+        "2018": 38,
+        "2019": 54,
+        "2020": 85,
+        "2024": 36,
+        "2025": 18
+      },
+      "bio": "Marc Andreessen co-founded Netscape and Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Marc+Andreessen&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/mandreessen"
+    },
+    {
+      "id": "byron-deeter",
+      "name": "Byron Deeter",
+      "currentFirm": "Bessemer Venture Partners",
+      "firms": [
+        "Bessemer Venture Partners"
+      ],
+      "notableDeals": [
+        "Shopify",
+        "Twilio",
+        "LinkedIn"
+      ],
+      "rankings": {
+        "2015": 48,
+        "2016": 32,
+        "2017": 37,
+        "2018": 15,
+        "2019": 31,
+        "2020": 37,
+        "2021": 42,
+        "2022": 95,
+        "2023": 97,
+        "2024": 98,
+        "2025": 60
+      },
+      "bio": "Byron Deeter is a venture capitalist at Bessemer Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Byron+Deeter&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/byrondeeter"
+    },
+    {
+      "id": "saurabh-gupta",
+      "name": "Saurabh Gupta",
+      "currentFirm": "DST Global",
+      "firms": [
+        "DST Global"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 57,
+        "2020": 55,
+        "2021": 55,
+        "2022": 53,
+        "2023": 48,
+        "2024": 42,
+        "2025": 15
+      },
+      "bio": "Saurabh Gupta is a venture capitalist at DST Global.",
+      "image": "https://ui-avatars.com/api/?name=Saurabh+Gupta&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/saurabhgupta"
+    },
+    {
+      "id": "pejman-nozad",
+      "name": "Pejman Nozad",
+      "currentFirm": "Pear VC",
+      "firms": [
+        "Pear VC",
+        "Pear Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 15,
+        "2022": 15,
+        "2023": 21,
+        "2024": 28,
+        "2025": 46
+      },
+      "bio": "Pejman Nozad is a venture capitalist at Pear VC.",
+      "image": "https://ui-avatars.com/api/?name=Pejman+Nozad&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/pejmannozad"
+    },
+    {
+      "id": "michael-moritz",
+      "name": "Michael Moritz",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 16,
+        "2016": 55,
+        "2017": 84,
+        "2018": 98,
+        "2019": 68,
+        "2022": 70
+      },
+      "bio": "Michael Moritz is a venture capitalist at Sequoia Capital.",
+      "image": "https://ui-avatars.com/api/?name=Michael+Moritz&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/michaelmoritz"
+    },
+    {
+      "id": "danny-rimer",
+      "name": "Danny Rimer",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [
+        "Skype",
+        "Etsy",
+        "Dropbox"
+      ],
+      "rankings": {
+        "2015": 31,
+        "2016": 24,
+        "2017": 53,
+        "2018": 59,
+        "2019": 61,
+        "2020": 58,
+        "2021": 75,
+        "2022": 71,
+        "2023": 16,
+        "2024": 68,
+        "2025": 94
+      },
+      "bio": "Danny Rimer is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Danny+Rimer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/dannyrimer"
+    },
+    {
+      "id": "eric-vishria",
+      "name": "Eric Vishria",
+      "currentFirm": "Benchmark",
+      "firms": [
+        "Benchmark"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 56,
+        "2019": 55,
+        "2020": 65,
+        "2022": 59,
+        "2023": 17,
+        "2024": 16,
+        "2025": 23
+      },
+      "bio": "Eric Vishria is a venture capitalist at Benchmark.",
+      "image": "https://ui-avatars.com/api/?name=Eric+Vishria&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/ericvishria"
+    },
+    {
+      "id": "avi-eyal",
+      "name": "Avi Eyal",
+      "currentFirm": "Entree Capital",
+      "firms": [
+        "Entree Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 66,
+        "2023": 46,
+        "2024": 30,
+        "2025": 16
+      },
+      "bio": "Avi Eyal is a venture capitalist at Entree Capital.",
+      "image": "https://ui-avatars.com/api/?name=Avi+Eyal&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/avieyal"
+    },
+    {
+      "id": "aneel-bhusri",
+      "name": "Aneel Bhusri",
+      "currentFirm": "Greylock Partners",
+      "firms": [
+        "Workday",
+        "Greylock Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 17,
+        "2016": 38,
+        "2017": 43,
+        "2018": 37,
+        "2019": 47,
+        "2020": 45,
+        "2021": 53
+      },
+      "bio": "Aneel Bhusri is a venture capitalist at Workday.",
+      "image": "https://ui-avatars.com/api/?name=Aneel+Bhusri&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "yuri-milner",
+      "name": "Yuri Milner",
+      "currentFirm": "DST Global",
+      "firms": [
+        "Digital Sky Technologies",
+        "DST Global"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 20,
+        "2016": 17,
+        "2017": 94,
+        "2018": 50,
+        "2019": 49,
+        "2020": 50,
+        "2021": 61
+      },
+      "bio": "Yuri Milner is a venture capitalist at Digital Sky Technologies.",
+      "image": "https://ui-avatars.com/api/?name=Yuri+Milner&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/yurimilner"
+    },
+    {
+      "id": "bill-trenchard",
+      "name": "Bill Trenchard",
+      "currentFirm": "First Round Capital",
+      "firms": [
+        "First Round Capital",
+        "First Round"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 26,
+        "2020": 17,
+        "2021": 97,
+        "2022": 84,
+        "2023": 98
+      },
+      "bio": "Bill Trenchard is a venture capitalist at First Round Capital.",
+      "image": "https://ui-avatars.com/api/?name=Bill+Trenchard&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "dennis-phelps",
+      "name": "Dennis Phelps",
+      "currentFirm": "IVP",
+      "firms": [
+        "Institutional Venture Partners",
+        "IVP"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 66,
+        "2016": 54,
+        "2017": 44,
+        "2018": 18,
+        "2019": 75
+      },
+      "bio": "Dennis Phelps is a venture capitalist at Institutional Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Dennis+Phelps&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "joe-lonsdale",
+      "name": "Joe Lonsdale",
+      "currentFirm": "8VC",
+      "firms": [
+        "Formation 8",
+        "Eight Partners",
+        "8VC"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 88,
+        "2016": 93,
+        "2017": 78,
+        "2018": 22,
+        "2021": 18,
+        "2022": 34,
+        "2023": 34,
+        "2024": 41,
+        "2025": 64
+      },
+      "bio": "Joe Lonsdale is a venture capitalist at Formation 8.",
+      "image": "https://ui-avatars.com/api/?name=Joe+Lonsdale&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/joelonsdale"
+    },
+    {
+      "id": "luciana-lixandru",
+      "name": "Luciana Lixandru",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 94,
+        "2022": 58,
+        "2023": 19,
+        "2024": 18,
+        "2025": 51
+      },
+      "bio": "Luciana Lixandru is a venture capitalist at Sequoia Capital.",
+      "image": "https://ui-avatars.com/api/?name=Luciana+Lixandru&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/lucianalixandru"
+    },
+    {
+      "id": "jeremy-liew",
+      "name": "Jeremy Liew",
+      "currentFirm": "Lightspeed Venture Partners",
+      "firms": [
+        "Lightspeed Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 50,
+        "2016": 40,
+        "2017": 41,
+        "2018": 34,
+        "2019": 22,
+        "2020": 34,
+        "2021": 19,
+        "2022": 45,
+        "2023": 45,
+        "2024": 52,
+        "2025": 52
+      },
+      "bio": "Jeremy Liew is a venture capitalist at Lightspeed Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jeremy+Liew&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/jeremyliew"
+    },
+    {
+      "id": "fisher-zhang",
+      "name": "Fisher Zhang",
+      "currentFirm": "5Y Capital",
+      "firms": [
+        "5Y Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 86,
+        "2022": 19,
+        "2023": 35,
+        "2024": 29,
+        "2025": 47
+      },
+      "bio": "Fisher Zhang is a venture capitalist at 5Y Capital.",
+      "image": "https://ui-avatars.com/api/?name=Fisher+Zhang&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "trae-stephens",
+      "name": "Trae Stephens",
+      "currentFirm": "Founders Fund",
+      "firms": [
+        "Founders Fund"
+      ],
+      "notableDeals": [
+        "Anduril",
+        "SpaceX"
+      ],
+      "rankings": {
+        "2024": 88,
+        "2025": 19
+      },
+      "bio": "Trae Stephens is a venture capitalist at Founders Fund.",
+      "image": "https://ui-avatars.com/api/?name=Trae+Stephens&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/traestephens"
+    },
+    {
+      "id": "jeffrey-jordan",
+      "name": "Jeffrey Jordan",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2016": 26,
+        "2018": 25,
+        "2020": 20
+      },
+      "bio": "Jeffrey Jordan is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Jeffrey+Jordan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ben-sun",
+      "name": "Ben Sun",
+      "currentFirm": "Primary Venture Partners",
+      "firms": [
+        "Primary Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 65,
+        "2023": 23,
+        "2024": 20,
+        "2025": 42
+      },
+      "bio": "Ben Sun is a venture capitalist at Primary Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Ben+Sun&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/bensun"
+    },
+    {
+      "id": "martin-mignot",
+      "name": "Martin Mignot",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 96,
+        "2023": 76,
+        "2024": 64,
+        "2025": 21
+      },
+      "bio": "Martin Mignot is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Martin+Mignot&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/martinmignot"
+    },
+    {
+      "id": "barry-schuler",
+      "name": "Barry Schuler",
+      "currentFirm": "DFJ Growth",
+      "firms": [
+        "DFJ Growth"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2023": 32,
+        "2024": 21,
+        "2025": 37
+      },
+      "bio": "Barry Schuler is a venture capitalist at DFJ Growth.",
+      "image": "https://ui-avatars.com/api/?name=Barry+Schuler&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "steven-ji",
+      "name": "Steven Ji",
+      "currentFirm": "Sequoia China",
+      "firms": [
+        "Sequoia Capital China",
+        "Sequoia China"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 22,
+        "2016": 58,
+        "2017": 46,
+        "2018": 49,
+        "2019": 43,
+        "2020": 39,
+        "2021": 46,
+        "2022": 62,
+        "2023": 60
+      },
+      "bio": "Steven Ji is a venture capitalist at Sequoia Capital China.",
+      "image": "https://ui-avatars.com/api/?name=Steven+Ji&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "john-doerr",
+      "name": "John Doerr",
+      "currentFirm": "Kleiner Perkins",
+      "firms": [
+        "Kleiner Perkins Caufield & Byers",
+        "Kleiner Perkins"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 28,
+        "2016": 22,
+        "2017": 32,
+        "2018": 36,
+        "2019": 44,
+        "2020": 42,
+        "2021": 51
+      },
+      "bio": "John Doerr is a venture capitalist at Kleiner Perkins Caufield & Byers.",
+      "image": "https://ui-avatars.com/api/?name=John+Doerr&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/johndoerr"
+    },
+    {
+      "id": "mamoon-hamid",
+      "name": "Mamoon Hamid",
+      "currentFirm": "Kleiner Perkins",
+      "firms": [
+        "The Social Capital Partnership",
+        "Social Capital",
+        "Kleiner Perkins Caufield & Byers",
+        "Kleiner Perkins"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 80,
+        "2016": 71,
+        "2017": 77,
+        "2018": 87,
+        "2020": 89,
+        "2022": 88,
+        "2023": 64,
+        "2024": 61,
+        "2025": 22
+      },
+      "bio": "Mamoon Hamid is a venture capitalist at The Social Capital Partnership.",
+      "image": "https://ui-avatars.com/api/?name=Mamoon+Hamid&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/mamoonhamid"
+    },
+    {
+      "id": "saar-gur",
+      "name": "Saar Gur",
+      "currentFirm": "CRV",
+      "firms": [
+        "CRV"
+      ],
+      "notableDeals": [
+        "DoorDash",
+        "Bird",
+        "Patreon"
+      ],
+      "rankings": {
+        "2021": 34,
+        "2022": 48,
+        "2023": 22,
+        "2024": 27,
+        "2025": 26
+      },
+      "bio": "Saar Gur is a venture capitalist at CRV.",
+      "image": "https://ui-avatars.com/api/?name=Saar+Gur&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/saargur"
+    },
+    {
+      "id": "marc-stad",
+      "name": "Marc Stad",
+      "currentFirm": "Dragoneer Investment Group",
+      "firms": [
+        "Dragoneer Investment Group"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 22,
+        "2023": 37,
+        "2024": 25,
+        "2025": 35
+      },
+      "bio": "Marc Stad is a venture capitalist at Dragoneer Investment Group.",
+      "image": "https://ui-avatars.com/api/?name=Marc+Stad&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "rebecca-lynn",
+      "name": "Rebecca Lynn",
+      "currentFirm": "Canvas Ventures",
+      "firms": [
+        "Canvas Venture Fund",
+        "Canvas Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 23,
+        "2016": 51,
+        "2017": 49,
+        "2018": 55,
+        "2019": 79
+      },
+      "bio": "Rebecca Lynn is a venture capitalist at Canvas Venture Fund.",
+      "image": "https://ui-avatars.com/api/?name=Rebecca+Lynn&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeremy-levine",
+      "name": "Jeremy Levine",
+      "currentFirm": "Bessemer Venture Partners",
+      "firms": [
+        "Bessemer Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 30,
+        "2016": 23,
+        "2017": 30,
+        "2018": 29,
+        "2019": 92,
+        "2021": 62
+      },
+      "bio": "Jeremy Levine is a venture capitalist at Bessemer Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jeremy+Levine&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "santi-subotovsky",
+      "name": "Santi Subotovsky",
+      "currentFirm": "Emergence Capital Partners",
+      "firms": [
+        "Emergence Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 23,
+        "2022": 33,
+        "2024": 76
+      },
+      "bio": "Santi Subotovsky is a venture capitalist at Emergence Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Santi+Subotovsky&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "rick-heitzmann",
+      "name": "Rick Heitzmann",
+      "currentFirm": "FirstMark",
+      "firms": [
+        "FirstMark Capital",
+        "FirstMark"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 30,
+        "2022": 26,
+        "2023": 39,
+        "2024": 23,
+        "2025": 63
+      },
+      "bio": "Rick Heitzmann is a venture capitalist at FirstMark Capital.",
+      "image": "https://ui-avatars.com/api/?name=Rick+Heitzmann&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/rickheitzmann"
+    },
+    {
+      "id": "salil-deshpande",
+      "name": "Salil Deshpande",
+      "currentFirm": "Uncorrelated",
+      "firms": [
+        "Bain Capital Ventures",
+        "Uncorrelated"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 24,
+        "2016": 52,
+        "2017": 50,
+        "2018": 57,
+        "2022": 87,
+        "2024": 77,
+        "2025": 81
+      },
+      "bio": "Salil Deshpande is a venture capitalist at Bain Capital Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Salil+Deshpande&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "bob-xu",
+      "name": "Bob Xu",
+      "currentFirm": "ZhenFund",
+      "firms": [
+        "Zhenfund",
+        "ZhenFund"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2016": 87,
+        "2018": 24,
+        "2020": 24
+      },
+      "bio": "Bob Xu is a venture capitalist at Zhenfund.",
+      "image": "https://ui-avatars.com/api/?name=Bob+Xu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "murat-bicer",
+      "name": "Murat Bicer",
+      "currentFirm": "CRV",
+      "firms": [
+        "CRV"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 36,
+        "2022": 37,
+        "2023": 29,
+        "2024": 24,
+        "2025": 61
+      },
+      "bio": "Murat Bicer is a venture capitalist at CRV.",
+      "image": "https://ui-avatars.com/api/?name=Murat+Bicer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "gili-raanan",
+      "name": "Gili Raanan",
+      "currentFirm": "Cyberstarts",
+      "firms": [
+        "Cyberstarts"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 24
+      },
+      "bio": "Gili Raanan is a venture capitalist at Cyberstarts.",
+      "image": "https://ui-avatars.com/api/?name=Gili+Raanan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ben-horowitz",
+      "name": "Ben Horowitz",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [
+        "GitHub",
+        "Lyft",
+        "Okta",
+        "Databricks"
+      ],
+      "rankings": {
+        "2015": 25,
+        "2016": 33,
+        "2017": 36,
+        "2018": 58,
+        "2019": 72,
+        "2021": 38,
+        "2022": 85,
+        "2023": 69,
+        "2024": 37,
+        "2025": 33
+      },
+      "bio": "Ben Horowitz co-founded Andreessen Horowitz and is the author of 'The Hard Thing About Hard Things.'",
+      "image": "https://ui-avatars.com/api/?name=Ben+Horowitz&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "allen-zhu",
+      "name": "Allen Zhu",
+      "currentFirm": "GSR Ventures",
+      "firms": [
+        "GSR Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 57,
+        "2016": 62,
+        "2017": 93,
+        "2018": 42,
+        "2019": 25,
+        "2020": 40,
+        "2021": 74,
+        "2022": 68,
+        "2023": 66,
+        "2024": 59,
+        "2025": 57
+      },
+      "bio": "Allen Zhu is a venture capitalist at GSR Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Allen+Zhu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "nicolas-szekasy",
+      "name": "Nicolas Szekasy",
+      "currentFirm": "Kaszek",
+      "firms": [
+        "Kaszek Ventures",
+        "Kaszek"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 63,
+        "2022": 25,
+        "2023": 52,
+        "2024": 47,
+        "2025": 45
+      },
+      "bio": "Nicolas Szekasy is a venture capitalist at Kaszek Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Nicolas+Szekasy&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "promod-haque",
+      "name": "Promod Haque",
+      "currentFirm": "Norwest Venture Partners",
+      "firms": [
+        "Norwest Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 26,
+        "2016": 31,
+        "2017": 33,
+        "2018": 28,
+        "2019": 30,
+        "2020": 30,
+        "2021": 43,
+        "2022": 51
+      },
+      "bio": "Promod Haque is a venture capitalist at Norwest Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Promod+Haque&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "tony-florence",
+      "name": "Tony Florence",
+      "currentFirm": "New Enterprise Associates",
+      "firms": [
+        "New Enterprise Associates"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 55,
+        "2016": 49,
+        "2017": 56,
+        "2018": 26
+      },
+      "bio": "Tony Florence is a venture capitalist at New Enterprise Associates.",
+      "image": "https://ui-avatars.com/api/?name=Tony+Florence&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "anton-levy",
+      "name": "Anton Levy",
+      "currentFirm": "General Atlantic",
+      "firms": [
+        "General Atlantic"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 87,
+        "2016": 79,
+        "2017": 26,
+        "2018": 41,
+        "2019": 40,
+        "2020": 41,
+        "2021": 45,
+        "2023": 67,
+        "2024": 72
+      },
+      "bio": "Anton Levy is a venture capitalist at General Atlantic.",
+      "image": "https://ui-avatars.com/api/?name=Anton+Levy&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "mar-hershenson",
+      "name": "Mar Hershenson",
+      "currentFirm": "Pear VC",
+      "firms": [
+        "Pear VC",
+        "Pear Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 29,
+        "2022": 30,
+        "2023": 26,
+        "2024": 31,
+        "2025": 44
+      },
+      "bio": "Mar Hershenson is a venture capitalist at Pear VC.",
+      "image": "https://ui-avatars.com/api/?name=Mar+Hershenson&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-sze",
+      "name": "David Sze",
+      "currentFirm": "Greylock Partners",
+      "firms": [
+        "Greylock Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 27,
+        "2016": 30,
+        "2017": 35,
+        "2018": 40,
+        "2019": 48,
+        "2020": 46,
+        "2021": 52
+      },
+      "bio": "David Sze is a venture capitalist at Greylock Partners.",
+      "image": "https://ui-avatars.com/api/?name=David+Sze&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jixun-foo",
+      "name": "Jixun Foo",
+      "currentFirm": "Granite Asia",
+      "firms": [
+        "GGV Capital",
+        "Granite Asia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 34,
+        "2019": 59,
+        "2020": 74,
+        "2021": 56,
+        "2022": 27,
+        "2023": 42,
+        "2024": 44,
+        "2025": 65
+      },
+      "bio": "Jixun Foo is a venture capitalist at GGV Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jixun+Foo&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ravi-mhatre",
+      "name": "Ravi Mhatre",
+      "currentFirm": "Lightspeed Venture Partners",
+      "firms": [
+        "Lightspeed Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 70,
+        "2018": 46,
+        "2019": 35,
+        "2020": 27,
+        "2021": 81,
+        "2025": 55
+      },
+      "bio": "Ravi Mhatre is a venture capitalist at Lightspeed Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Ravi+Mhatre&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "yi-cao",
+      "name": "Yi Cao",
+      "currentFirm": "Source Code Capital",
+      "firms": [
+        "Source Code Capital"
+      ],
+      "notableDeals": [
+        "ByteDance",
+        "Meituan"
+      ],
+      "rankings": {
+        "2018": 72,
+        "2019": 46,
+        "2020": 51,
+        "2021": 27,
+        "2022": 32,
+        "2023": 53,
+        "2024": 35,
+        "2025": 29
+      },
+      "bio": "Yi Cao is a venture capitalist at Source Code Capital.",
+      "image": "https://ui-avatars.com/api/?name=Yi+Cao&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "asheem-chandna",
+      "name": "Asheem Chandna",
+      "currentFirm": "Greylock Partners",
+      "firms": [
+        "Greylock Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 62,
+        "2016": 42,
+        "2017": 28,
+        "2018": 89,
+        "2019": 87,
+        "2020": 94
+      },
+      "bio": "Asheem Chandna is a venture capitalist at Greylock Partners.",
+      "image": "https://ui-avatars.com/api/?name=Asheem+Chandna&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "pawel-chudzinski",
+      "name": "Pawel Chudzinski",
+      "currentFirm": "Point Nine Capital",
+      "firms": [
+        "Point Nine",
+        "Point Nine Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 90,
+        "2023": 44,
+        "2024": 51,
+        "2025": 28
+      },
+      "bio": "Pawel Chudzinski is a venture capitalist at Point Nine.",
+      "image": "https://ui-avatars.com/api/?name=Pawel+Chudzinski&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "mike-volpi",
+      "name": "Mike Volpi",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 81,
+        "2019": 65,
+        "2020": 53,
+        "2022": 41,
+        "2023": 30,
+        "2024": 33,
+        "2025": 48
+      },
+      "bio": "Mike Volpi is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Mike+Volpi&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "topher-conway",
+      "name": "Topher Conway",
+      "currentFirm": "SV Angel",
+      "firms": [
+        "SV Angel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 98,
+        "2023": 90,
+        "2024": 83,
+        "2025": 30
+      },
+      "bio": "Topher Conway is a venture capitalist at SV Angel.",
+      "image": "https://ui-avatars.com/api/?name=Topher+Conway&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "duane-kuang",
+      "name": "Duane Kuang",
+      "currentFirm": "Qiming Venture Partners",
+      "firms": [
+        "Qiming Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 58,
+        "2016": 57,
+        "2017": 55,
+        "2018": 44,
+        "2019": 34,
+        "2020": 36,
+        "2021": 31,
+        "2022": 44,
+        "2023": 59,
+        "2025": 58
+      },
+      "bio": "Duane Kuang is a venture capitalist at Qiming Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Duane+Kuang&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "tom-stafford",
+      "name": "Tom Stafford",
+      "currentFirm": "DST Global",
+      "firms": [
+        "DST Global"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 31,
+        "2023": 43,
+        "2024": 69,
+        "2025": 43
+      },
+      "bio": "Tom Stafford is a venture capitalist at DST Global.",
+      "image": "https://ui-avatars.com/api/?name=Tom+Stafford&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "tuck-lye-koh",
+      "name": "Tuck Lye Koh",
+      "currentFirm": "Shunwei Capital",
+      "firms": [
+        "Shunwei Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 31
+      },
+      "bio": "Tuck Lye Koh is a venture capitalist at Shunwei Capital.",
+      "image": "https://ui-avatars.com/api/?name=Tuck+Lye+Koh&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "hurst-lin",
+      "name": "Hurst Lin",
+      "currentFirm": "DCM",
+      "firms": [
+        "DCM"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 32,
+        "2016": 48,
+        "2017": 47,
+        "2018": 64,
+        "2019": 96,
+        "2022": 46,
+        "2023": 40,
+        "2024": 32,
+        "2025": 34
+      },
+      "bio": "Hurst Lin is a venture capitalist at DCM.",
+      "image": "https://ui-avatars.com/api/?name=Hurst+Lin&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "scott-raney",
+      "name": "Scott Raney",
+      "currentFirm": "Redpoint Ventures",
+      "firms": [
+        "Redpoint Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 90,
+        "2019": 98,
+        "2020": 96,
+        "2021": 60,
+        "2022": 39,
+        "2023": 70,
+        "2024": 97,
+        "2025": 32
+      },
+      "bio": "Scott Raney is a venture capitalist at Redpoint Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Scott+Raney&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "nisa-leung",
+      "name": "Nisa Leung",
+      "currentFirm": "Qiming Venture Partners",
+      "firms": [
+        "Qiming Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 49,
+        "2016": 47,
+        "2017": 52,
+        "2018": 33,
+        "2019": 53,
+        "2020": 33,
+        "2021": 72,
+        "2022": 61,
+        "2023": 41,
+        "2024": 40,
+        "2025": 82
+      },
+      "bio": "Nisa Leung is a venture capitalist at Qiming Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Nisa+Leung&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ravi-viswanathan",
+      "name": "Ravi Viswanathan",
+      "currentFirm": "New Enterprise Associates",
+      "firms": [
+        "New Enterprise Associates"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 51,
+        "2016": 34
+      },
+      "bio": "Ravi Viswanathan is a venture capitalist at New Enterprise Associates.",
+      "image": "https://ui-avatars.com/api/?name=Ravi+Viswanathan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "aydin-senkut",
+      "name": "Aydin Senkut",
+      "currentFirm": "Felicis Ventures",
+      "firms": [
+        "Felicis Ventures"
+      ],
+      "notableDeals": [
+        "Shopify",
+        "Credit Karma",
+        "Fitbit"
+      ],
+      "rankings": {
+        "2015": 38,
+        "2016": 41,
+        "2017": 48,
+        "2018": 53,
+        "2019": 36,
+        "2020": 52,
+        "2021": 67,
+        "2022": 47,
+        "2023": 55,
+        "2024": 85,
+        "2025": 79
+      },
+      "bio": "Aydin Senkut is a venture capitalist at Felicis Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Aydin+Senkut&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "pat-grady",
+      "name": "Pat Grady",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia Capital",
+        "Sequoia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 93,
+        "2021": 59,
+        "2022": 83,
+        "2023": 87,
+        "2024": 79,
+        "2025": 36
+      },
+      "bio": "Pat Grady is a venture capitalist at Sequoia Capital.",
+      "image": "https://ui-avatars.com/api/?name=Pat+Grady&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ping-li",
+      "name": "Ping Li",
+      "currentFirm": "Accel Partners",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 52,
+        "2016": 37,
+        "2017": 42,
+        "2018": 45,
+        "2019": 80,
+        "2020": 90
+      },
+      "bio": "Ping Li is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Ping+Li&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "brad-gerstner",
+      "name": "Brad Gerstner",
+      "currentFirm": "Altimeter Capital",
+      "firms": [
+        "Altimeter Capital"
+      ],
+      "notableDeals": [
+        "Snowflake",
+        "Uber"
+      ],
+      "rankings": {
+        "2022": 93,
+        "2025": 40
+      },
+      "bio": "Brad Gerstner is a venture capitalist at Altimeter Capital.",
+      "image": "https://ui-avatars.com/api/?name=Brad+Gerstner&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "shardul-shah",
+      "name": "Shardul Shah",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 56,
+        "2021": 82,
+        "2023": 79,
+        "2024": 48,
+        "2025": 41
+      },
+      "bio": "Shardul Shah is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Shardul+Shah&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "koichiro-nakamura",
+      "name": "Koichiro Nakamura",
+      "currentFirm": "Sozo Ventures",
+      "firms": [
+        "Sozo Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 71,
+        "2022": 63,
+        "2023": 54,
+        "2024": 45,
+        "2025": 53
+      },
+      "bio": "Koichiro Nakamura is a venture capitalist at Sozo Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Koichiro+Nakamura&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jim-tananbaum",
+      "name": "Jim Tananbaum",
+      "currentFirm": "Foresite Capital",
+      "firms": [
+        "Foresite Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 68,
+        "2016": 60,
+        "2017": 57,
+        "2018": 48,
+        "2019": 50,
+        "2020": 48,
+        "2021": 49
+      },
+      "bio": "Jim Tananbaum is a venture capitalist at Foresite Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jim+Tananbaum&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "john-vrionis",
+      "name": "John Vrionis",
+      "currentFirm": "Lightspeed Venture Partners",
+      "firms": [
+        "Lightspeed Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 61,
+        "2016": 59,
+        "2017": 54,
+        "2018": 95,
+        "2019": 51,
+        "2020": 49,
+        "2021": 64,
+        "2022": 64
+      },
+      "bio": "John Vrionis is a venture capitalist at Lightspeed Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=John+Vrionis&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "nigel-morris",
+      "name": "Nigel Morris",
+      "currentFirm": "QED Investors",
+      "firms": [
+        "QED Investors"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 99,
+        "2021": 83,
+        "2022": 54,
+        "2023": 94,
+        "2024": 50,
+        "2025": 90
+      },
+      "bio": "Nigel Morris is a venture capitalist at QED Investors.",
+      "image": "https://ui-avatars.com/api/?name=Nigel+Morris&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "rahul-mehta",
+      "name": "Rahul Mehta",
+      "currentFirm": "DST Global",
+      "firms": [
+        "DST Global"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 50,
+        "2023": 84,
+        "2024": 81,
+        "2025": 73
+      },
+      "bio": "Rahul Mehta is a venture capitalist at DST Global.",
+      "image": "https://ui-avatars.com/api/?name=Rahul+Mehta&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "venky-ganesan",
+      "name": "Venky Ganesan",
+      "currentFirm": "Menlo Ventures",
+      "firms": [
+        "Menlo Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 74,
+        "2016": 65,
+        "2017": 59,
+        "2018": 54,
+        "2019": 52,
+        "2020": 54,
+        "2021": 66
+      },
+      "bio": "Venky Ganesan is a venture capitalist at Menlo Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Venky+Ganesan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-george",
+      "name": "David George",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 87,
+        "2022": 52,
+        "2023": 61,
+        "2024": 55,
+        "2025": 54
+      },
+      "bio": "David George is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=David+George&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "theresia-gouw",
+      "name": "Theresia Gouw",
+      "currentFirm": "Aspect Ventures",
+      "firms": [
+        "Aspect Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 54,
+        "2016": 64,
+        "2017": 69,
+        "2018": 69
+      },
+      "bio": "Theresia Gouw is a venture capitalist at Aspect Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Theresia+Gouw&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "kirsten-green",
+      "name": "Kirsten Green",
+      "currentFirm": "Forerunner",
+      "firms": [
+        "Forerunner Ventures",
+        "Forerunner"
+      ],
+      "notableDeals": [
+        "Dollar Shave Club",
+        "Glossier",
+        "Warby Parker"
+      ],
+      "rankings": {
+        "2017": 88,
+        "2018": 76,
+        "2019": 94,
+        "2020": 83,
+        "2021": 73,
+        "2022": 56,
+        "2023": 58,
+        "2024": 65,
+        "2025": 70
+      },
+      "bio": "Kirsten Green is a venture capitalist at Forerunner Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Kirsten+Green&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/kirstengreen"
+    },
+    {
+      "id": "bruce-golden",
+      "name": "Bruce Golden",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 67,
+        "2016": 61,
+        "2017": 58,
+        "2018": 60,
+        "2019": 62,
+        "2020": 61
+      },
+      "bio": "Bruce Golden is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Bruce+Golden&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "suyan-zhang",
+      "name": "Suyan Zhang",
+      "currentFirm": "IDG Capital Partners",
+      "firms": [
+        "IDG Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 75,
+        "2016": 66,
+        "2017": 60,
+        "2018": 61,
+        "2019": 58
+      },
+      "bio": "Suyan Zhang is a venture capitalist at IDG Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Suyan+Zhang&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "philippe-botteri",
+      "name": "Philippe Botteri",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 65,
+        "2022": 89,
+        "2023": 68,
+        "2024": 71,
+        "2025": 59
+      },
+      "bio": "Philippe Botteri is a venture capitalist at Accel.",
+      "image": "https://ui-avatars.com/api/?name=Philippe+Botteri&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "max-gazor",
+      "name": "Max Gazor",
+      "currentFirm": "CRV",
+      "firms": [
+        "CRV"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 79,
+        "2023": 77,
+        "2024": 60,
+        "2025": 67
+      },
+      "bio": "Max Gazor is a venture capitalist at CRV.",
+      "image": "https://ui-avatars.com/api/?name=Max+Gazor&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-lee",
+      "name": "David Lee",
+      "currentFirm": "SV Angel",
+      "firms": [
+        "SV Angel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 72,
+        "2016": 67,
+        "2017": 62,
+        "2018": 62,
+        "2019": 63,
+        "2020": 62
+      },
+      "bio": "David Lee is a venture capitalist at SV Angel.",
+      "image": "https://ui-avatars.com/api/?name=David+Lee&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "chetan-puttagunta",
+      "name": "Chetan Puttagunta",
+      "currentFirm": "Benchmark",
+      "firms": [
+        "Benchmark Capital",
+        "Benchmark"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 80,
+        "2021": 79,
+        "2022": 75,
+        "2023": 62,
+        "2024": 67,
+        "2025": 68
+      },
+      "bio": "Chetan Puttagunta is a venture capitalist at Benchmark Capital.",
+      "image": "https://ui-avatars.com/api/?name=Chetan+Puttagunta&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "josh-stein",
+      "name": "Josh Stein",
+      "currentFirm": "Threshold Ventures",
+      "firms": [
+        "Draper Fisher Jurvetson",
+        "Threshold Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 65,
+        "2016": 68,
+        "2017": 63,
+        "2018": 65,
+        "2019": 64,
+        "2020": 63
+      },
+      "bio": "Josh Stein is a venture capitalist at Draper Fisher Jurvetson.",
+      "image": "https://ui-avatars.com/api/?name=Josh+Stein&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "rob-ward",
+      "name": "Rob Ward",
+      "currentFirm": "Meritech Capital Partners",
+      "firms": [
+        "Meritech Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 64,
+        "2019": 95
+      },
+      "bio": "Rob Ward is a venture capitalist at Meritech Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Rob+Ward&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "rich-wong",
+      "name": "Rich Wong",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 97,
+        "2018": 88,
+        "2019": 93,
+        "2020": 98,
+        "2021": 89,
+        "2023": 65,
+        "2025": 91
+      },
+      "bio": "Rich Wong is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Rich+Wong&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "izhar-armony",
+      "name": "Izhar Armony",
+      "currentFirm": "CRV",
+      "firms": [
+        "Charles River Ventures",
+        "CRV"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 73,
+        "2016": 69,
+        "2017": 66,
+        "2018": 66,
+        "2019": 67,
+        "2020": 66
+      },
+      "bio": "Izhar Armony is a venture capitalist at Charles River Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Izhar+Armony&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "peter-levine",
+      "name": "Peter Levine",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 96,
+        "2016": 78,
+        "2017": 67,
+        "2018": 81,
+        "2020": 95
+      },
+      "bio": "Peter Levine is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=Peter+Levine&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "shailendra-singh",
+      "name": "Shailendra Singh",
+      "currentFirm": "Sequoia Capital India",
+      "firms": [
+        "Sequoia Capital India"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 69,
+        "2020": 67
+      },
+      "bio": "Shailendra Singh is a venture capitalist at Sequoia Capital India.",
+      "image": "https://ui-avatars.com/api/?name=Shailendra+Singh&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "frank-rotman",
+      "name": "Frank Rotman",
+      "currentFirm": "QED Investors",
+      "firms": [
+        "QED Investors"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 70,
+        "2020": 68,
+        "2021": 68,
+        "2023": 86,
+        "2024": 75
+      },
+      "bio": "Frank Rotman is a venture capitalist at QED Investors.",
+      "image": "https://ui-avatars.com/api/?name=Frank+Rotman&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "shervin-pishevar",
+      "name": "Shervin Pishevar",
+      "currentFirm": "Sherpa Ventures",
+      "firms": [
+        "Sherpa Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 69,
+        "2016": 81,
+        "2017": 82
+      },
+      "bio": "Shervin Pishevar is a venture capitalist at Sherpa Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Shervin+Pishevar&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeff-crowe",
+      "name": "Jeff Crowe",
+      "currentFirm": "Norwest Venture Partners",
+      "firms": [
+        "Norwest Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 84,
+        "2017": 98,
+        "2018": 90,
+        "2019": 71,
+        "2020": 69,
+        "2021": 69
+      },
+      "bio": "Jeff Crowe is a venture capitalist at Norwest Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jeff+Crowe&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "young-guo",
+      "name": "Young Guo",
+      "currentFirm": "IDG Capital",
+      "firms": [
+        "IDG Capital Partners",
+        "IDG Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 92,
+        "2019": 83,
+        "2020": 82,
+        "2022": 69
+      },
+      "bio": "Young Guo is a venture capitalist at IDG Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Young+Guo&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "daniel-levine",
+      "name": "Daniel Levine",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 69
+      },
+      "bio": "Daniel Levine is a venture capitalist at Accel.",
+      "image": "https://ui-avatars.com/api/?name=Daniel+Levine&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "bryan-schreier",
+      "name": "Bryan Schreier",
+      "currentFirm": "Sequoia Capital",
+      "firms": [
+        "Sequoia Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 71,
+        "2016": 70,
+        "2017": 87
+      },
+      "bio": "Bryan Schreier is a venture capitalist at Sequoia Capital.",
+      "image": "https://ui-avatars.com/api/?name=Bryan+Schreier&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ann-miurako",
+      "name": "Ann Miura-Ko",
+      "currentFirm": "Floodgate",
+      "firms": [
+        "Floodgate"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 71,
+        "2018": 70,
+        "2020": 92,
+        "2021": 85,
+        "2022": 86,
+        "2023": 71
+      },
+      "bio": "Ann Miura-Ko is a venture capitalist at Floodgate.",
+      "image": "https://ui-avatars.com/api/?name=Ann+Miura-Ko&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "matt-cohler",
+      "name": "Matt Cohler",
+      "currentFirm": "Benchmark",
+      "firms": [
+        "Benchmark"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 76,
+        "2020": 70
+      },
+      "bio": "Matt Cohler is a venture capitalist at Benchmark.",
+      "image": "https://ui-avatars.com/api/?name=Matt+Cohler&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "matt-witheiler",
+      "name": "Matt Witheiler",
+      "currentFirm": "Wellington Management",
+      "firms": [
+        "Wellington Management"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 70,
+        "2023": 78,
+        "2024": 78,
+        "2025": 77
+      },
+      "bio": "Matt Witheiler is a venture capitalist at Wellington Management.",
+      "image": "https://ui-avatars.com/api/?name=Matt+Witheiler&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ashvin-bachireddy",
+      "name": "Ashvin Bachireddy",
+      "currentFirm": "SV Angel",
+      "firms": [
+        "Geodesic Capital",
+        "SV Angel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 90,
+        "2022": 91,
+        "2023": 83,
+        "2024": 70,
+        "2025": 72
+      },
+      "bio": "Ashvin Bachireddy is a venture capitalist at Geodesic Capital.",
+      "image": "https://ui-avatars.com/api/?name=Ashvin+Bachireddy&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeff-clavier",
+      "name": "Jeff Clavier",
+      "currentFirm": "Uncork Capital",
+      "firms": [
+        "SoftTech VC",
+        "Uncork Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 92,
+        "2016": 72,
+        "2017": 73,
+        "2018": 71
+      },
+      "bio": "Jeff Clavier is a venture capitalist at SoftTech VC.",
+      "image": "https://ui-avatars.com/api/?name=Jeff+Clavier&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ryan-sweeney",
+      "name": "Ryan Sweeney",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 73,
+        "2020": 71,
+        "2021": 91,
+        "2022": 82,
+        "2023": 73
+      },
+      "bio": "Ryan Sweeney is a venture capitalist at Accel.",
+      "image": "https://ui-avatars.com/api/?name=Ryan+Sweeney&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ken-howery",
+      "name": "Ken Howery",
+      "currentFirm": "Founders Fund",
+      "firms": [
+        "Founders Fund"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 91,
+        "2016": 76,
+        "2017": 72
+      },
+      "bio": "Ken Howery is a venture capitalist at Founders Fund.",
+      "image": "https://ui-avatars.com/api/?name=Ken+Howery&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jing-hong",
+      "name": "Jing Hong",
+      "currentFirm": "Gaocheng Capital",
+      "firms": [
+        "Gaocheng Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 81,
+        "2023": 72
+      },
+      "bio": "Jing Hong is a venture capitalist at Gaocheng Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jing+Hong&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "shawn-carolan",
+      "name": "Shawn Carolan",
+      "currentFirm": "Menlo Ventures",
+      "firms": [
+        "Menlo Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 78,
+        "2016": 99,
+        "2024": 73
+      },
+      "bio": "Shawn Carolan is a venture capitalist at Menlo Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Shawn+Carolan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "charles-moldow",
+      "name": "Charles Moldow",
+      "currentFirm": "Foundation Capital",
+      "firms": [
+        "Foundation Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 93,
+        "2016": 73,
+        "2017": 76
+      },
+      "bio": "Charles Moldow is a venture capitalist at Foundation Capital.",
+      "image": "https://ui-avatars.com/api/?name=Charles+Moldow&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jules-maltz",
+      "name": "Jules Maltz",
+      "currentFirm": "Institutional Venture Partners",
+      "firms": [
+        "Institutional Venture Partners",
+        "IVP"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 86,
+        "2019": 90,
+        "2020": 73
+      },
+      "bio": "Jules Maltz is a venture capitalist at Institutional Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jules+Maltz&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "kevin-efrusy",
+      "name": "Kevin Efrusy",
+      "currentFirm": "Accel Partners",
+      "firms": [
+        "Accel Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 94,
+        "2016": 74
+      },
+      "bio": "Kevin Efrusy is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Kevin+Efrusy&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-fialkow",
+      "name": "David Fialkow",
+      "currentFirm": "General Catalyst Partners",
+      "firms": [
+        "General Catalyst Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 74
+      },
+      "bio": "David Fialkow is a venture capitalist at General Catalyst Partners.",
+      "image": "https://ui-avatars.com/api/?name=David+Fialkow&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "michael-eisenberg",
+      "name": "Michael Eisenberg",
+      "currentFirm": "Aleph",
+      "firms": [
+        "Aleph Europe",
+        "Aleph"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 74,
+        "2019": 97
+      },
+      "bio": "Michael Eisenberg is a venture capitalist at Aleph Europe.",
+      "image": "https://ui-avatars.com/api/?name=Michael+Eisenberg&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "joel-cutler",
+      "name": "Joel Cutler",
+      "currentFirm": "General Catalyst",
+      "firms": [
+        "General Catalyst"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 74
+      },
+      "bio": "Joel Cutler is a venture capitalist at General Catalyst.",
+      "image": "https://ui-avatars.com/api/?name=Joel+Cutler&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "john-lindfors",
+      "name": "John Lindfors",
+      "currentFirm": "DST Global",
+      "firms": [
+        "DST Global"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 78,
+        "2024": 74,
+        "2025": 78
+      },
+      "bio": "John Lindfors is a venture capitalist at DST Global.",
+      "image": "https://ui-avatars.com/api/?name=John+Lindfors&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "carl-eschenbach",
+      "name": "Carl Eschenbach",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 74,
+        "2023": 80
+      },
+      "bio": "Carl Eschenbach is a venture capitalist at Sequoia.",
+      "image": "https://ui-avatars.com/api/?name=Carl+Eschenbach&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "lauren-kolodny",
+      "name": "Lauren Kolodny",
+      "currentFirm": "Acrew Capital",
+      "firms": [
+        "Acrew Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2023": 96,
+        "2025": 74
+      },
+      "bio": "Lauren Kolodny is a venture capitalist at Acrew Capital.",
+      "image": "https://ui-avatars.com/api/?name=Lauren+Kolodny&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ted-schlein",
+      "name": "Ted Schlein",
+      "currentFirm": "Kleiner Perkins Caufield & Byers",
+      "firms": [
+        "Kleiner Perkins Caufield & Byers"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 85,
+        "2016": 75,
+        "2017": 80,
+        "2018": 85,
+        "2019": 99
+      },
+      "bio": "Ted Schlein is a venture capitalist at Kleiner Perkins Caufield & Byers.",
+      "image": "https://ui-avatars.com/api/?name=Ted+Schlein&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeff-horing",
+      "name": "Jeff Horing",
+      "currentFirm": "Insight Venture Partners",
+      "firms": [
+        "Insight Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 75
+      },
+      "bio": "Jeff Horing is a venture capitalist at Insight Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jeff+Horing&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-yuan",
+      "name": "David Yuan",
+      "currentFirm": "Redpoint Ventures",
+      "firms": [
+        "Redpoint Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 75
+      },
+      "bio": "David Yuan is a venture capitalist at Redpoint Ventures.",
+      "image": "https://ui-avatars.com/api/?name=David+Yuan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "john-ofarrell",
+      "name": "John O'Farrell",
+      "currentFirm": "Andreessen Horowitz",
+      "firms": [
+        "Andreessen Horowitz"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 76
+      },
+      "bio": "John O'Farrell is a venture capitalist at Andreessen Horowitz.",
+      "image": "https://ui-avatars.com/api/?name=John+O'Farrell&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "glenn-solomon",
+      "name": "Glenn Solomon",
+      "currentFirm": "GGV Capital",
+      "firms": [
+        "GGV Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 76
+      },
+      "bio": "Glenn Solomon is a venture capitalist at GGV Capital.",
+      "image": "https://ui-avatars.com/api/?name=Glenn+Solomon&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "elwin-yuan",
+      "name": "Elwin Yuan",
+      "currentFirm": "5Y Capital",
+      "firms": [
+        "5Y Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 76
+      },
+      "bio": "Elwin Yuan is a venture capitalist at 5Y Capital.",
+      "image": "https://ui-avatars.com/api/?name=Elwin+Yuan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "beth-seidenberg",
+      "name": "Beth Seidenberg",
+      "currentFirm": "Kleiner Perkins Caufield & Byers",
+      "firms": [
+        "Kleiner Perkins Caufield & Byers"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 77,
+        "2016": 90
+      },
+      "bio": "Beth Seidenberg is a venture capitalist at Kleiner Perkins Caufield & Byers.",
+      "image": "https://ui-avatars.com/api/?name=Beth+Seidenberg&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ben-holmes",
+      "name": "Ben Holmes",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 95,
+        "2016": 77
+      },
+      "bio": "Ben Holmes is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Ben+Holmes&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "quan-zhou",
+      "name": "Quan Zhou",
+      "currentFirm": "IDG Capital Partners",
+      "firms": [
+        "IDG Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 77
+      },
+      "bio": "Quan Zhou is a venture capitalist at IDG Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Quan+Zhou&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "chris-fralic",
+      "name": "Chris Fralic",
+      "currentFirm": "First Round Capital",
+      "firms": [
+        "First Round Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 77
+      },
+      "bio": "Chris Fralic is a venture capitalist at First Round Capital.",
+      "image": "https://ui-avatars.com/api/?name=Chris+Fralic&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "subrata-mitra",
+      "name": "Subrata Mitra",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 93,
+        "2022": 77
+      },
+      "bio": "Subrata Mitra is a venture capitalist at Accel.",
+      "image": "https://ui-avatars.com/api/?name=Subrata+Mitra&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "roger-ehrenberg",
+      "name": "Roger Ehrenberg",
+      "currentFirm": "IA Ventures",
+      "firms": [
+        "IA Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 78,
+        "2020": 88,
+        "2021": 92
+      },
+      "bio": "Roger Ehrenberg is a venture capitalist at IA Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Roger+Ehrenberg&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "aileen-lee",
+      "name": "Aileen Lee",
+      "currentFirm": "Cowboy Ventures",
+      "firms": [
+        "Cowboy Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 93,
+        "2019": 81,
+        "2020": 78
+      },
+      "bio": "Aileen Lee is a venture capitalist at Cowboy Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Aileen+Lee&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/aileenlee"
+    },
+    {
+      "id": "peter-wagner",
+      "name": "Peter Wagner",
+      "currentFirm": "Wing Venture Partners",
+      "firms": [
+        "Wing Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 79,
+        "2016": 100
+      },
+      "bio": "Peter Wagner is a venture capitalist at Wing Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Peter+Wagner&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "bijan-sabet",
+      "name": "Bijan Sabet",
+      "currentFirm": "Spark Capital",
+      "firms": [
+        "Spark Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 89,
+        "2016": 96,
+        "2017": 79
+      },
+      "bio": "Bijan Sabet is a venture capitalist at Spark Capital.",
+      "image": "https://ui-avatars.com/api/?name=Bijan+Sabet&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "sonali-de-rycker",
+      "name": "Sonali De Rycker",
+      "currentFirm": "Accel",
+      "firms": [
+        "Accel Partners",
+        "Accel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 99,
+        "2018": 91,
+        "2019": 82,
+        "2020": 79,
+        "2021": 80
+      },
+      "bio": "Sonali De Rycker is a venture capitalist at Accel Partners.",
+      "image": "https://ui-avatars.com/api/?name=Sonali+De+Rycker&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "forest-baskett",
+      "name": "Forest Baskett",
+      "currentFirm": "New Enterprise Associates",
+      "firms": [
+        "New Enterprise Associates"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 97,
+        "2016": 80
+      },
+      "bio": "Forest Baskett is a venture capitalist at New Enterprise Associates.",
+      "image": "https://ui-avatars.com/api/?name=Forest+Baskett&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ron-conway",
+      "name": "Ron Conway",
+      "currentFirm": "SV Angel",
+      "firms": [
+        "SV Angel"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 96,
+        "2018": 80
+      },
+      "bio": "Ron Conway is a venture capitalist at SV Angel.",
+      "image": "https://ui-avatars.com/api/?name=Ron+Conway&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "fredrik-cassel",
+      "name": "Fredrik Cassel",
+      "currentFirm": "Creandum",
+      "firms": [
+        "Creandum"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 81,
+        "2022": 80
+      },
+      "bio": "Fredrik Cassel is a venture capitalist at Creandum.",
+      "image": "https://ui-avatars.com/api/?name=Fredrik+Cassel&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "shaun-maguire",
+      "name": "Shaun Maguire",
+      "currentFirm": "Sequoia",
+      "firms": [
+        "Sequoia"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 80
+      },
+      "bio": "Shaun Maguire is a venture capitalist at Sequoia.",
+      "image": "https://ui-avatars.com/api/?name=Shaun+Maguire&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "stuart-peterson",
+      "name": "Stuart Peterson",
+      "currentFirm": "ARTIS Ventures",
+      "firms": [
+        "ARTIS Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 90,
+        "2016": 97,
+        "2017": 81
+      },
+      "bio": "Stuart Peterson is a venture capitalist at ARTIS Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Stuart+Peterson&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ben-nye",
+      "name": "Ben Nye",
+      "currentFirm": "Bain Capital Ventures",
+      "firms": [
+        "Bain Capital Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 82,
+        "2016": 83
+      },
+      "bio": "Ben Nye is a venture capitalist at Bain Capital Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Ben+Nye&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeffrey-lieberman",
+      "name": "Jeffrey Lieberman",
+      "currentFirm": "Insight Venture Partners",
+      "firms": [
+        "Insight Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 98,
+        "2016": 82
+      },
+      "bio": "Jeffrey Lieberman is a venture capitalist at Insight Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jeffrey+Lieberman&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "neil-rimer",
+      "name": "Neil Rimer",
+      "currentFirm": "Index Ventures",
+      "firms": [
+        "Index Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 82
+      },
+      "bio": "Neil Rimer is a venture capitalist at Index Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Neil+Rimer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-singer",
+      "name": "David Singer",
+      "currentFirm": "Maverick Ventures",
+      "firms": [
+        "Maverick Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2023": 82
+      },
+      "bio": "David Singer is a venture capitalist at Maverick Ventures.",
+      "image": "https://ui-avatars.com/api/?name=David+Singer&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "gordon-ritter",
+      "name": "Gordon Ritter",
+      "currentFirm": "Emergence Capital Partners",
+      "firms": [
+        "Emergence Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 83,
+        "2016": 98
+      },
+      "bio": "Gordon Ritter is a venture capitalist at Emergence Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Gordon+Ritter&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jason-green",
+      "name": "Jason Green",
+      "currentFirm": "Emergence Capital Partners",
+      "firms": [
+        "Emergence Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 83
+      },
+      "bio": "Jason Green is a venture capitalist at Emergence Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Jason+Green&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-chao",
+      "name": "David Chao",
+      "currentFirm": "DCM",
+      "firms": [
+        "DCM"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2018": 83
+      },
+      "bio": "David Chao is a venture capitalist at DCM.",
+      "image": "https://ui-avatars.com/api/?name=David+Chao&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "pete-sonsini",
+      "name": "Pete Sonsini",
+      "currentFirm": "Laude Ventures",
+      "firms": [
+        "Laude Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 83
+      },
+      "bio": "Pete Sonsini is a venture capitalist at Laude Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Pete+Sonsini&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "sunil-dhaliwal",
+      "name": "Sunil Dhaliwal",
+      "currentFirm": "Amplify Partners",
+      "firms": [
+        "Amplify Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 84
+      },
+      "bio": "Sunil Dhaliwal is a venture capitalist at Amplify Partners.",
+      "image": "https://ui-avatars.com/api/?name=Sunil+Dhaliwal&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "elliot-geidt",
+      "name": "Elliot Geidt",
+      "currentFirm": "Redpoint Ventures",
+      "firms": [
+        "Redpoint Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 84,
+        "2023": 91
+      },
+      "bio": "Elliot Geidt is a venture capitalist at Redpoint Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Elliot+Geidt&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "annie-lamont",
+      "name": "Annie Lamont",
+      "currentFirm": "Oak HC/FT",
+      "firms": [
+        "Oak HC/FT"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 84,
+        "2025": 93
+      },
+      "bio": "Annie Lamont is a venture capitalist at Oak HC/FT.",
+      "image": "https://ui-avatars.com/api/?name=Annie+Lamont&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "james-topper",
+      "name": "James Topper",
+      "currentFirm": "Frazier Healthcare Ventures",
+      "firms": [
+        "Frazier Healthcare Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 99,
+        "2016": 85
+      },
+      "bio": "James Topper is a venture capitalist at Frazier Healthcare Ventures.",
+      "image": "https://ui-avatars.com/api/?name=James+Topper&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-weiden",
+      "name": "David Weiden",
+      "currentFirm": "Khosla Ventures",
+      "firms": [
+        "Khosla Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 85,
+        "2019": 86
+      },
+      "bio": "David Weiden is a venture capitalist at Khosla Ventures.",
+      "image": "https://ui-avatars.com/api/?name=David+Weiden&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-mott",
+      "name": "David Mott",
+      "currentFirm": "NEA",
+      "firms": [
+        "NEA"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2019": 85
+      },
+      "bio": "David Mott is a venture capitalist at NEA.",
+      "image": "https://ui-avatars.com/api/?name=David+Mott&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-sacks",
+      "name": "David Sacks",
+      "currentFirm": "Craft Ventures",
+      "firms": [
+        "Craft Ventures"
+      ],
+      "notableDeals": [
+        "SpaceX",
+        "Slack",
+        "Airbnb"
+      ],
+      "rankings": {
+        "2025": 85
+      },
+      "bio": "David Sacks is a co-founder of Craft Ventures and member of the PayPal Mafia.",
+      "image": "https://ui-avatars.com/api/?name=David+Sacks&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false,
+      "linkedin": "https://www.linkedin.com/in/davidsacks"
+    },
+    {
+      "id": "michael-dearing",
+      "name": "Michael Dearing",
+      "currentFirm": "Harrison Metal",
+      "firms": [
+        "Harrison Metal"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 86,
+        "2016": 92,
+        "2019": 91
+      },
+      "bio": "Michael Dearing is a venture capitalist at Harrison Metal.",
+      "image": "https://ui-avatars.com/api/?name=Michael+Dearing&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "devdutt-yellurkar",
+      "name": "Devdutt Yellurkar",
+      "currentFirm": "CRV",
+      "firms": [
+        "CRV"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 86
+      },
+      "bio": "Devdutt Yellurkar is a venture capitalist at CRV.",
+      "image": "https://ui-avatars.com/api/?name=Devdutt+Yellurkar&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "reshma-sohoni",
+      "name": "Reshma Sohoni",
+      "currentFirm": "Seedcamp",
+      "firms": [
+        "Seedcamp"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2022": 92,
+        "2023": 93,
+        "2024": 86,
+        "2025": 99
+      },
+      "bio": "Reshma Sohoni is a venture capitalist at Seedcamp.",
+      "image": "https://ui-avatars.com/api/?name=Reshma+Sohoni&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "wesley-chan",
+      "name": "Wesley Chan",
+      "currentFirm": "FPV",
+      "firms": [
+        "FPV Ventures",
+        "FPV"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 94,
+        "2025": 86
+      },
+      "bio": "Wesley Chan is a venture capitalist at FPV Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Wesley+Chan&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "elliot",
+      "name": "Elliot",
+      "currentFirm": "Geidt Redpoint",
+      "firms": [
+        "Geidt Redpoint"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 87
+      },
+      "bio": "Elliot is a venture capitalist at Geidt Redpoint.",
+      "image": "https://ui-avatars.com/api/?name=Elliot&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "elad-gil",
+      "name": "Elad Gil",
+      "currentFirm": "Gil Capital",
+      "firms": [
+        "Gil Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 87
+      },
+      "bio": "Elad Gil is a venture capitalist at Gil Capital.",
+      "image": "https://ui-avatars.com/api/?name=Elad+Gil&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "harry-weller",
+      "name": "Harry Weller",
+      "currentFirm": "New Enterprise Associates",
+      "firms": [
+        "New Enterprise Associates"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2016": 88
+      },
+      "bio": "Harry Weller is a venture capitalist at New Enterprise Associates.",
+      "image": "https://ui-avatars.com/api/?name=Harry+Weller&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "tom-loverro",
+      "name": "Tom Loverro",
+      "currentFirm": "IVP",
+      "firms": [
+        "IVP"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 88
+      },
+      "bio": "Tom Loverro is a venture capitalist at IVP.",
+      "image": "https://ui-avatars.com/api/?name=Tom+Loverro&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ross-fubini",
+      "name": "Ross Fubini",
+      "currentFirm": "XYZ Venture Capital",
+      "firms": [
+        "XYZ Venture Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 88
+      },
+      "bio": "Ross Fubini is a venture capitalist at XYZ Venture Capital.",
+      "image": "https://ui-avatars.com/api/?name=Ross+Fubini&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "dave-mcclure",
+      "name": "Dave McClure",
+      "currentFirm": "500 Startups",
+      "firms": [
+        "500 Startups"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2016": 89
+      },
+      "bio": "Dave McClure is a venture capitalist at 500 Startups.",
+      "image": "https://ui-avatars.com/api/?name=Dave+McClure&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "deven-parekh",
+      "name": "Deven Parekh",
+      "currentFirm": "Insight Venture Partners",
+      "firms": [
+        "Insight Venture Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2017": 89
+      },
+      "bio": "Deven Parekh is a venture capitalist at Insight Venture Partners.",
+      "image": "https://ui-avatars.com/api/?name=Deven+Parekh&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "laurel-bowden",
+      "name": "Laurel Bowden",
+      "currentFirm": "83North",
+      "firms": [
+        "83North"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2023": 89,
+        "2024": 91
+      },
+      "bio": "Laurel Bowden is a venture capitalist at 83North.",
+      "image": "https://ui-avatars.com/api/?name=Laurel+Bowden&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "kevin-spain",
+      "name": "Kevin Spain",
+      "currentFirm": "Emergence Capital Partners",
+      "firms": [
+        "Emergence Capital Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 90
+      },
+      "bio": "Kevin Spain is a venture capitalist at Emergence Capital Partners.",
+      "image": "https://ui-avatars.com/api/?name=Kevin+Spain&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "stephen-jurvetson",
+      "name": "Stephen Jurvetson",
+      "currentFirm": "Draper Fisher Jurvetson",
+      "firms": [
+        "Draper Fisher Jurvetson"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2015": 100,
+        "2016": 91
+      },
+      "bio": "Stephen Jurvetson is a venture capitalist at Draper Fisher Jurvetson.",
+      "image": "https://ui-avatars.com/api/?name=Stephen+Jurvetson&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "tim-connors",
+      "name": "Tim Connors",
+      "currentFirm": "PivotNorth Capital",
+      "firms": [
+        "PivotNorth Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2020": 91
+      },
+      "bio": "Tim Connors is a venture capitalist at PivotNorth Capital.",
+      "image": "https://ui-avatars.com/api/?name=Tim+Connors&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "adeyemi-ajao",
+      "name": "Adeyemi Ajao",
+      "currentFirm": "Base10 Partners",
+      "firms": [
+        "Base10 Partners"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2023": 92
+      },
+      "bio": "Adeyemi Ajao is a venture capitalist at Base10 Partners.",
+      "image": "https://ui-avatars.com/api/?name=Adeyemi+Ajao&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "justin-niu",
+      "name": "Justin Niu",
+      "currentFirm": "IDG Capital",
+      "firms": [
+        "IDG Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 92
+      },
+      "bio": "Justin Niu is a venture capitalist at IDG Capital.",
+      "image": "https://ui-avatars.com/api/?name=Justin+Niu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "jeremy-philips",
+      "name": "Jeremy Philips",
+      "currentFirm": "Spark Capital",
+      "firms": [
+        "Spark Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 93
+      },
+      "bio": "Jeremy Philips is a venture capitalist at Spark Capital.",
+      "image": "https://ui-avatars.com/api/?name=Jeremy+Philips&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "ruby-lu",
+      "name": "Ruby Lu",
+      "currentFirm": "Atypical Ventures",
+      "firms": [
+        "Atypical Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2021": 95
+      },
+      "bio": "Ruby Lu is a venture capitalist at Atypical Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Ruby+Lu&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "annabelle-yu-long",
+      "name": "Annabelle Yu Long",
+      "currentFirm": "BAI Capital",
+      "firms": [
+        "BAI Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 95
+      },
+      "bio": "Annabelle Yu Long is a venture capitalist at BAI Capital.",
+      "image": "https://ui-avatars.com/api/?name=Annabelle+Yu+Long&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "roger-lee",
+      "name": "Roger Lee",
+      "currentFirm": "Battery Ventures",
+      "firms": [
+        "Battery Ventures"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2024": 96
+      },
+      "bio": "Roger Lee is a venture capitalist at Battery Ventures.",
+      "image": "https://ui-avatars.com/api/?name=Roger+Lee&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "adam-ross",
+      "name": "Adam Ross",
+      "currentFirm": "Goldcrest Capital",
+      "firms": [
+        "Goldcrest Capital"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 96
+      },
+      "bio": "Adam Ross is a venture capitalist at Goldcrest Capital.",
+      "image": "https://ui-avatars.com/api/?name=Adam+Ross&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "david-su",
+      "name": "David Su",
+      "currentFirm": "Matrix Partners China",
+      "firms": [
+        "Matrix Partners China"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 97
+      },
+      "bio": "David Su is a venture capitalist at Matrix Partners China.",
+      "image": "https://ui-avatars.com/api/?name=David+Su&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    },
+    {
+      "id": "eric-liaw",
+      "name": "Eric Liaw",
+      "currentFirm": "IVP",
+      "firms": [
+        "IVP"
+      ],
+      "notableDeals": [],
+      "rankings": {
+        "2025": 100
+      },
+      "bio": "Eric Liaw is a venture capitalist at IVP.",
+      "image": "https://ui-avatars.com/api/?name=Eric+Liaw&background=f59e0b&color=fff&size=200&bold=true",
+      "featured": false
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "zero-to-one",
+      "title": "Zero to One: Building Monopolies",
+      "author": "Peter Thiel",
+      "type": "framework",
+      "topics": [
+        "strategy",
+        "monopolies",
+        "contrarian-thinking"
+      ],
+      "readTime": "8 min",
+      "keyTakeaways": [
+        "Competition is for losers - aim to build monopolies through unique value",
+        "Go from 0 to 1 (creating something new) rather than 1 to n (copying what works)",
+        "Ask: 'What important truth do very few people agree with you on?'",
+        "Startups should aim for 10x improvement, not incremental gains",
+        "The best businesses are built on secrets others haven't discovered"
+      ],
+      "framework": {
+        "name": "The Monopoly Checklist",
+        "steps": [
+          "Proprietary Technology: Can you build something 10x better?",
+          "Network Effects: Does the product get better as more people use it?",
+          "Economies of Scale: Do margins improve as you grow?",
+          "Branding: Can you create a strong, defensible brand?"
+        ]
+      },
+      "actionableInsights": [
+        "Start with a small market you can dominate, then expand",
+        "Focus on being the last mover in your category, not the first",
+        "Build a team of missionaries, not mercenaries",
+        "Plan for the long term - think in decades, not quarters"
+      ],
+      "quote": "Every moment in business happens only once. The next Bill Gates will not build an operating system. The next Larry Page won't make a search engine.",
+      "sourceUrl": "https://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296"
+    },
+    {
+      "id": "network-effects",
+      "title": "Understanding Network Effects",
+      "author": "Reid Hoffman",
+      "type": "framework",
+      "topics": [
+        "network-effects",
+        "scaling",
+        "growth"
+      ],
+      "readTime": "10 min",
+      "keyTakeaways": [
+        "Network effects create winner-take-all or winner-take-most markets",
+        "Direct network effects: product improves as more users join (Facebook)",
+        "Indirect network effects: more users attract more complementors (iOS/apps)",
+        "Data network effects: more usage improves the product (Google Search)",
+        "The key is reaching critical mass before competitors"
+      ],
+      "framework": {
+        "name": "Network Effect Evaluation",
+        "steps": [
+          "Identify the network: Who are the nodes and what are the connections?",
+          "Measure network density: How connected are users to each other?",
+          "Assess switching costs: What keeps users from leaving?",
+          "Evaluate defensibility: Can competitors replicate the network?"
+        ]
+      },
+      "actionableInsights": [
+        "Solve the chicken-and-egg problem by subsidizing one side of the market",
+        "Focus on a single geography or vertical to build density first",
+        "Create features that increase user-to-user connections",
+        "Build switching costs through data, relationships, and integrations"
+      ],
+      "quote": "If you're not embarrassed by the first version of your product, you've launched too late.",
+      "sourceUrl": "https://mastersofscale.com/"
+    },
+    {
+      "id": "blitzscaling",
+      "title": "Blitzscaling: Prioritizing Speed Over Efficiency",
+      "author": "Reid Hoffman",
+      "type": "framework",
+      "topics": [
+        "scaling",
+        "growth",
+        "market-timing"
+      ],
+      "readTime": "12 min",
+      "keyTakeaways": [
+        "Blitzscaling = prioritizing speed over efficiency in the face of uncertainty",
+        "Only blitzscale when: first-mover advantage matters AND market is winner-take-all",
+        "Accept inefficiency and 'bad' management practices to grow faster",
+        "Hire for the next stage, not the current one",
+        "Culture and values become your management system at scale"
+      ],
+      "framework": {
+        "name": "The 5 Stages of Blitzscaling",
+        "steps": [
+          "Family (1-9 employees): Founder does everything",
+          "Tribe (10-99): Hire generalists, establish culture",
+          "Village (100-999): Add specialists, middle management",
+          "City (1000-9999): Formal processes, executive team",
+          "Nation (10000+): Focus on culture, decentralize decisions"
+        ]
+      },
+      "actionableInsights": [
+        "Raise more money than you think you need",
+        "Hire people who've operated at 10x your current scale",
+        "Let fires burn - focus only on existential threats",
+        "Embrace chaos but maintain clear priorities"
+      ],
+      "quote": "Speed is the ultimate weapon in business. All else being equal, the fastest company wins.",
+      "sourceUrl": "https://www.amazon.com/Blitzscaling-Lightning-Fast-Building-Massively-Companies/dp/1524761419"
+    },
+    {
+      "id": "hard-thing",
+      "title": "The Hard Thing About Hard Things",
+      "author": "Ben Horowitz",
+      "type": "framework",
+      "topics": [
+        "leadership",
+        "crisis-management",
+        "operations"
+      ],
+      "readTime": "10 min",
+      "keyTakeaways": [
+        "There's no recipe for hard decisions - you have to make them yourself",
+        "Take care of the people, the products, and the profits - in that order",
+        "The most important skill is managing your own psychology",
+        "Peacetime CEO vs Wartime CEO require different approaches",
+        "Build a culture that can handle bad news"
+      ],
+      "framework": {
+        "name": "Wartime vs Peacetime Leadership",
+        "steps": [
+          "Peacetime: Expand market, encourage creativity, delegate",
+          "Wartime: Focus on survival, make hard calls, lead from front",
+          "Know which mode you're in - don't use peacetime tactics in war",
+          "Communicate the situation clearly to your team"
+        ]
+      },
+      "actionableInsights": [
+        "When laying people off, do it once, do it right, and take responsibility",
+        "Hire for strength, not lack of weakness",
+        "Train your people - it's the highest-leverage activity",
+        "Build a culture where people can disagree and commit"
+      ],
+      "quote": "Hard things are hard because there are no easy answers or recipes. They are hard because your emotions are at odds with your logic.",
+      "sourceUrl": "https://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205"
+    },
+    {
+      "id": "early-stage-investing",
+      "title": "Early Stage Investing Masterclass",
+      "author": "Bill Gurley",
+      "type": "framework",
+      "topics": [
+        "valuation",
+        "market-sizing",
+        "due-diligence"
+      ],
+      "readTime": "15 min",
+      "keyTakeaways": [
+        "Focus on 'above the line' metrics: revenue quality, not just quantity",
+        "Sustainable competitive advantage matters more than current growth",
+        "Unit economics must work at scale, not just in aggregate",
+        "The best companies have organic growth, not paid acquisition",
+        "Beware of 'gross margin deception' in marketplace businesses"
+      ],
+      "framework": {
+        "name": "Above the Line Metrics",
+        "steps": [
+          "Revenue Quality: Is it recurring? High margin? Growing organically?",
+          "Customer Acquisition: CAC payback < 12 months? LTV/CAC > 3x?",
+          "Retention: Net revenue retention > 100%? Low churn?",
+          "Market Position: Category leader? Defensible moat?"
+        ]
+      },
+      "actionableInsights": [
+        "Calculate true unit economics including all costs",
+        "Look for businesses with negative churn (expansion revenue)",
+        "Prefer companies with pricing power over those competing on price",
+        "Assess founder-market fit, not just product-market fit"
+      ],
+      "quote": "The most dangerous thing in investing is a good story that isn't backed by good numbers.",
+      "sourceUrl": "https://abovethecrowd.com/"
+    },
+    {
+      "id": "marketplace-guide",
+      "title": "Building and Investing in Marketplaces",
+      "author": "Jeff Jordan",
+      "type": "framework",
+      "topics": [
+        "marketplaces",
+        "liquidity",
+        "network-effects"
+      ],
+      "readTime": "12 min",
+      "keyTakeaways": [
+        "Marketplaces are hard to start but incredibly defensible once working",
+        "Liquidity is everything - focus on matching supply and demand",
+        "Take rate should reflect value created, not just transaction facilitation",
+        "The best marketplaces become the 'system of record' for their industry",
+        "Geographic or vertical density beats broad but thin coverage"
+      ],
+      "framework": {
+        "name": "Marketplace Health Metrics",
+        "steps": [
+          "Liquidity: What % of listings result in transactions?",
+          "Match Quality: How satisfied are both sides?",
+          "Repeat Rate: Do users come back without marketing?",
+          "Take Rate Sustainability: Can you increase it over time?"
+        ]
+      },
+      "actionableInsights": [
+        "Start with the harder side of the marketplace (usually supply)",
+        "Constrain your market initially to build density",
+        "Add services that increase switching costs (payments, tools, data)",
+        "Measure GMV but optimize for take rate and repeat usage"
+      ],
+      "quote": "The best marketplaces don't just connect buyers and sellers - they make both sides better at what they do.",
+      "sourceUrl": "https://a16z.com/marketplace-100/"
+    },
+    {
+      "id": "saas-metrics",
+      "title": "SaaS Metrics That Matter",
+      "author": "David Skok",
+      "type": "framework",
+      "topics": [
+        "saas",
+        "metrics",
+        "unit-economics"
+      ],
+      "readTime": "10 min",
+      "keyTakeaways": [
+        "SaaS businesses are valued on recurring revenue and growth efficiency",
+        "CAC payback period should be < 12 months for SMB, < 18 for enterprise",
+        "Net Revenue Retention > 100% means you can grow without new customers",
+        "Rule of 40: Growth rate + profit margin should exceed 40%",
+        "Magic Number measures sales efficiency (> 0.75 is good)"
+      ],
+      "framework": {
+        "name": "SaaS Health Dashboard",
+        "steps": [
+          "Growth: MRR growth rate, new vs expansion revenue",
+          "Retention: Gross retention, net retention, logo churn",
+          "Efficiency: CAC payback, LTV/CAC, Magic Number",
+          "Unit Economics: Gross margin, contribution margin"
+        ]
+      },
+      "actionableInsights": [
+        "Track cohort retention, not just aggregate metrics",
+        "Invest in customer success to drive expansion revenue",
+        "Segment metrics by customer size and acquisition channel",
+        "Focus on net retention before scaling acquisition"
+      ],
+      "quote": "The most important metric for a SaaS business is Net Revenue Retention. If it's above 100%, you have a money machine.",
+      "sourceUrl": "https://www.forentrepreneurs.com/saas-metrics-2/"
+    },
+    {
+      "id": "crypto-thesis",
+      "title": "The Crypto Investment Thesis",
+      "author": "Chris Dixon",
+      "type": "framework",
+      "topics": [
+        "crypto",
+        "web3",
+        "decentralization"
+      ],
+      "readTime": "12 min",
+      "keyTakeaways": [
+        "Crypto enables new forms of ownership and governance",
+        "Tokens align incentives between platforms and users",
+        "Web3 = read + write + own (vs Web2 = read + write)",
+        "Decentralization creates censorship resistance and trust",
+        "The best crypto projects have strong communities and developer ecosystems"
+      ],
+      "framework": {
+        "name": "Crypto Project Evaluation",
+        "steps": [
+          "Problem: Does decentralization solve a real problem?",
+          "Token Design: Do incentives align all stakeholders?",
+          "Community: Is there organic developer and user activity?",
+          "Technical: Is the architecture sound and scalable?"
+        ]
+      },
+      "actionableInsights": [
+        "Look for projects with real usage, not just speculation",
+        "Evaluate the team's ability to ship and iterate",
+        "Consider regulatory risk and compliance approach",
+        "Focus on infrastructure and developer tools early in cycles"
+      ],
+      "quote": "The next major wave of the internet will be built on crypto rails, enabling new forms of ownership and coordination.",
+      "sourceUrl": "https://cdixon.org/"
+    },
+    {
+      "id": "fintech-playbook",
+      "title": "The Fintech Investment Playbook",
+      "author": "Micky Malka",
+      "type": "framework",
+      "topics": [
+        "fintech",
+        "disruption",
+        "financial-services"
+      ],
+      "readTime": "10 min",
+      "keyTakeaways": [
+        "Financial services is the largest industry ripe for disruption",
+        "Trust and regulatory compliance are moats, not just obstacles",
+        "The best fintechs reduce friction while maintaining security",
+        "Embedded finance will be bigger than standalone fintech",
+        "Global markets often leapfrog developed markets in adoption"
+      ],
+      "framework": {
+        "name": "Fintech Opportunity Assessment",
+        "steps": [
+          "Pain Point: What friction exists in current financial services?",
+          "Regulatory Path: Is there a clear path to compliance?",
+          "Unit Economics: Can you acquire customers profitably?",
+          "Defensibility: What prevents incumbents from copying you?"
+        ]
+      },
+      "actionableInsights": [
+        "Start with underserved segments ignored by incumbents",
+        "Build compliance into the product from day one",
+        "Focus on one product done exceptionally well before expanding",
+        "Consider B2B2C models to leverage existing distribution"
+      ],
+      "quote": "The biggest fintech opportunities are in markets where trust in traditional institutions is lowest.",
+      "sourceUrl": "https://www.ribbitcap.com/"
+    },
+    {
+      "id": "seed-investing",
+      "title": "The Art of Seed Investing",
+      "author": "Josh Kopelman",
+      "type": "framework",
+      "topics": [
+        "seed-stage",
+        "founder-support",
+        "early-stage"
+      ],
+      "readTime": "8 min",
+      "keyTakeaways": [
+        "At seed stage, you're betting on people more than products",
+        "Look for founders with unique insights into their market",
+        "The best seed investments often look 'too early' to others",
+        "Help founders with recruiting, not just capital",
+        "Build a portfolio - even great investors are wrong most of the time"
+      ],
+      "framework": {
+        "name": "Seed Stage Founder Evaluation",
+        "steps": [
+          "Insight: Do they know something others don't?",
+          "Execution: Can they ship product quickly?",
+          "Resilience: Will they persist through setbacks?",
+          "Coachability: Do they learn and adapt?"
+        ]
+      },
+      "actionableInsights": [
+        "Reference check founders with people who've worked with them",
+        "Look for evidence of resourcefulness and scrappiness",
+        "Assess the quality of early hires and advisors",
+        "Prefer founders who've experienced the problem firsthand"
+      ],
+      "quote": "The best founders don't just see the future - they have a unique insight into why now is the right time.",
+      "sourceUrl": "https://firstround.com/review/"
+    },
+    {
+      "id": "enterprise-software",
+      "title": "Enterprise Software Investing",
+      "author": "Byron Deeter",
+      "type": "framework",
+      "topics": [
+        "enterprise",
+        "cloud",
+        "saas"
+      ],
+      "readTime": "10 min",
+      "keyTakeaways": [
+        "Cloud has fundamentally changed enterprise software economics",
+        "The best enterprise companies have 'land and expand' motions",
+        "Product-led growth is increasingly important even in enterprise",
+        "Vertical SaaS often has better retention than horizontal",
+        "AI is creating a new wave of enterprise software opportunities"
+      ],
+      "framework": {
+        "name": "Enterprise Software Checklist",
+        "steps": [
+          "Market: Is the TAM large and growing?",
+          "Product: Is there clear ROI for customers?",
+          "Go-to-Market: Is there an efficient sales motion?",
+          "Retention: Do customers expand over time?"
+        ]
+      },
+      "actionableInsights": [
+        "Look for products that become 'systems of record'",
+        "Prefer companies with multiple expansion vectors",
+        "Assess the quality of the customer base (logos matter)",
+        "Evaluate the competitive landscape and differentiation"
+      ],
+      "quote": "The best enterprise software companies don't just sell products - they become essential infrastructure.",
+      "sourceUrl": "https://www.bvp.com/cloud"
+    },
+    {
+      "id": "climate-tech",
+      "title": "Climate Tech Investing",
+      "author": "Vinod Khosla",
+      "type": "framework",
+      "topics": [
+        "climate",
+        "cleantech",
+        "sustainability"
+      ],
+      "readTime": "12 min",
+      "keyTakeaways": [
+        "Climate tech requires patient capital and long time horizons",
+        "Focus on technologies that can scale to gigatons of impact",
+        "The best climate investments also have strong economics",
+        "Policy tailwinds are accelerating but shouldn't be the only driver",
+        "Hardware + software combinations often create the best moats"
+      ],
+      "framework": {
+        "name": "Climate Tech Evaluation",
+        "steps": [
+          "Impact: Can this scale to meaningful climate impact?",
+          "Economics: Does it work without subsidies long-term?",
+          "Technology: Is the science proven and scalable?",
+          "Team: Do they have deep domain expertise?"
+        ]
+      },
+      "actionableInsights": [
+        "Look for technologies at the 'knee of the curve' in cost reduction",
+        "Consider the full value chain, not just the core technology",
+        "Assess regulatory and policy risk carefully",
+        "Prefer solutions that also solve other problems (cost, convenience)"
+      ],
+      "quote": "The biggest opportunities in climate tech are where you can make the sustainable choice also the economic choice.",
+      "sourceUrl": "https://www.khoslaventures.com/"
+    }
+  ],
+  "stories": [
+    {
+      "id": "whatsapp-deal",
+      "title": "The $19 Billion WhatsApp Deal",
+      "investor": "Jim Goetz",
+      "summary": "How Jim Goetz's $60M investment in WhatsApp turned into $3 billion when Facebook acquired the company for $19 billion in 2014.",
+      "year": 2014,
+      "returnMultiple": "50x",
+      "lessons": [
+        "Conviction in contrarian bets",
+        "Understanding global markets",
+        "Patience with growth"
+      ]
+    },
+    {
+      "id": "airbnb-journey",
+      "title": "Airbnb: From Air Mattresses to $100B",
+      "investor": "Alfred Lin",
+      "summary": "Alfred Lin's journey with Airbnb from early investment through IPO, navigating the pandemic and emerging stronger.",
+      "year": 2020,
+      "returnMultiple": "100x+",
+      "lessons": [
+        "Backing exceptional founders",
+        "Long-term thinking",
+        "Crisis as opportunity"
+      ]
+    },
+    {
+      "id": "uber-rise",
+      "title": "The Uber Rollercoaster",
+      "investor": "Bill Gurley",
+      "summary": "Bill Gurley's investment in Uber and the tumultuous journey through hypergrowth, controversy, and eventual IPO.",
+      "year": 2019,
+      "returnMultiple": "25x",
+      "lessons": [
+        "Market timing",
+        "Governance matters",
+        "Managing founder relationships"
+      ]
+    },
+    {
+      "id": "bytedance-bet",
+      "title": "Betting on ByteDance",
+      "investor": "Neil Shen",
+      "summary": "How Neil Shen identified ByteDance early and backed the company that would create TikTok.",
+      "year": 2023,
+      "returnMultiple": "200x+",
+      "lessons": [
+        "Understanding local markets",
+        "AI and content",
+        "Global expansion potential"
+      ]
+    },
+    {
+      "id": "coinbase-crypto",
+      "title": "Coinbase: Crypto Goes Mainstream",
+      "investor": "Fred Wilson",
+      "summary": "Fred Wilson's early bet on Coinbase and the long road to making cryptocurrency accessible to mainstream investors.",
+      "year": 2021,
+      "returnMultiple": "100x+",
+      "lessons": [
+        "Regulatory navigation",
+        "Infrastructure investing",
+        "Long-term conviction"
+      ]
+    },
+    {
+      "id": "snowflake-ipo",
+      "title": "Snowflake: The Largest Software IPO",
+      "investor": "Mike Speiser",
+      "summary": "How Mike Speiser incubated Snowflake at Sutter Hill Ventures and built it into the largest software IPO in history.",
+      "year": 2020,
+      "returnMultiple": "100x+",
+      "lessons": [
+        "Incubation model",
+        "Enterprise software timing",
+        "Patient capital"
+      ]
+    }
+  ],
+  "firms": [
+    {
+      "name": "Sequoia Capital",
+      "aum": "$85B",
+      "founded": 1972,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "aum": "$35B",
+      "founded": 2009,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Benchmark",
+      "aum": "$4B",
+      "founded": 1995,
+      "hq": "San Francisco, CA"
+    },
+    {
+      "name": "Founders Fund",
+      "aum": "$11B",
+      "founded": 2005,
+      "hq": "San Francisco, CA"
+    },
+    {
+      "name": "Greylock Partners",
+      "aum": "$5B",
+      "founded": 1965,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Kleiner Perkins",
+      "aum": "$3B",
+      "founded": 1972,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Union Square Ventures",
+      "aum": "$2B",
+      "founded": 2003,
+      "hq": "New York, NY"
+    },
+    {
+      "name": "GGV Capital",
+      "aum": "$9B",
+      "founded": 2000,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Tiger Global",
+      "aum": "$70B",
+      "founded": 2001,
+      "hq": "New York, NY"
+    },
+    {
+      "name": "General Catalyst",
+      "aum": "$25B",
+      "founded": 2000,
+      "hq": "Cambridge, MA"
+    },
+    {
+      "name": "Khosla Ventures",
+      "aum": "$15B",
+      "founded": 2004,
+      "hq": "Menlo Park, CA"
+    },
+    {
+      "name": "Ribbit Capital",
+      "aum": "$6B",
+      "founded": 2012,
+      "hq": "Palo Alto, CA"
+    },
+    {
+      "name": "Index Ventures",
+      "aum": "$12B",
+      "founded": 1996,
+      "hq": "San Francisco, CA"
+    },
+    {
+      "name": "Accel",
+      "aum": "$15B",
+      "founded": 1983,
+      "hq": "Palo Alto, CA"
+    },
+    {
+      "name": "First Round Capital",
+      "aum": "$1B",
+      "founded": 2004,
+      "hq": "San Francisco, CA"
+    },
+    {
+      "name": "Lightspeed Venture Partners",
+      "aum": "$18B",
+      "founded": 2000,
+      "hq": "Menlo Park, CA"
+    }
+  ]
+}

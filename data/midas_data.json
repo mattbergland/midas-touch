@@ -1,0 +1,1816 @@
+{
+  "2015": [
+    {
+      "rank": 1,
+      "name": "Jim Goetz",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 2,
+      "name": "Peter Fenton",
+      "firm": "Benchmark",
+      "year": 2015
+    },
+    {
+      "rank": 3,
+      "name": "Chris Sacca",
+      "firm": "Lowercase Capital",
+      "year": 2015
+    },
+    {
+      "rank": 4,
+      "name": "Josh Kopelman",
+      "firm": "First Round Capital",
+      "year": 2015
+    },
+    {
+      "rank": 5,
+      "name": "Steve Anderson",
+      "firm": "Baseline Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 6,
+      "name": "Douglas Leone",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 7,
+      "name": "Paul Madera",
+      "firm": "Meritech Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 8,
+      "name": "Neil Shen",
+      "firm": "Sequoia Capital China",
+      "year": 2015
+    },
+    {
+      "rank": 9,
+      "name": "Bill Gurley",
+      "firm": "Benchmark",
+      "year": 2015
+    },
+    {
+      "rank": 10,
+      "name": "Jenny Lee",
+      "firm": "GGV Capital",
+      "year": 2015
+    },
+    {
+      "rank": 11,
+      "name": "Scott Sandell",
+      "firm": "New Enterprise Associates",
+      "year": 2015
+    },
+    {
+      "rank": 12,
+      "name": "Peter Thiel",
+      "firm": "Founders Fund",
+      "year": 2015
+    },
+    {
+      "rank": 13,
+      "name": "Jim Breyer",
+      "firm": "Breyer Capital",
+      "year": 2015
+    },
+    {
+      "rank": 14,
+      "name": "Mike Maples,",
+      "firm": "Jr. Floodgate",
+      "year": 2015
+    },
+    {
+      "rank": 15,
+      "name": "Mary Meeker",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2015
+    },
+    {
+      "rank": 16,
+      "name": "Michael Moritz",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 17,
+      "name": "Aneel Bhusri",
+      "firm": "Workday",
+      "year": 2015
+    },
+    {
+      "rank": 18,
+      "name": "Fred Wilson",
+      "firm": "Union Square Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 19,
+      "name": "Marc Andreessen",
+      "firm": "Andreessen Horowitz",
+      "year": 2015
+    },
+    {
+      "rank": 20,
+      "name": "Yuri Milner",
+      "firm": "Digital Sky Technologies",
+      "year": 2015
+    },
+    {
+      "rank": 21,
+      "name": "Roelof Botha",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 22,
+      "name": "Steven Ji",
+      "firm": "Sequoia Capital China",
+      "year": 2015
+    },
+    {
+      "rank": 23,
+      "name": "Rebecca Lynn",
+      "firm": "Canvas Venture Fund",
+      "year": 2015
+    },
+    {
+      "rank": 24,
+      "name": "Salil Deshpande",
+      "firm": "Bain Capital Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 25,
+      "name": "Ben Horowitz",
+      "firm": "Andreessen Horowitz",
+      "year": 2015
+    },
+    {
+      "rank": 26,
+      "name": "Promod Haque",
+      "firm": "Norwest Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 27,
+      "name": "David Sze",
+      "firm": "Greylock Partners",
+      "year": 2015
+    },
+    {
+      "rank": 28,
+      "name": "Jeremy Levine",
+      "firm": "Bessemer Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 29,
+      "name": "Alfred Lin",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 30,
+      "name": "John Doerr",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2015
+    },
+    {
+      "rank": 31,
+      "name": "Todd Chaffee",
+      "firm": "Institutional Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 32,
+      "name": "Hurst Lin",
+      "firm": "DCM",
+      "year": 2015
+    },
+    {
+      "rank": 33,
+      "name": "Danny Rimer",
+      "firm": "Index Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 34,
+      "name": "Reid Hoffman",
+      "firm": "LinkedIn",
+      "year": 2015
+    },
+    {
+      "rank": 35,
+      "name": "Jixun Foo",
+      "firm": "GGV Capital",
+      "year": 2015
+    },
+    {
+      "rank": 36,
+      "name": "Asheem Chandna",
+      "firm": "Greylock Partners",
+      "year": 2015
+    },
+    {
+      "rank": 37,
+      "name": "Sameer Gandhi",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 38,
+      "name": "Gaurav Garg",
+      "firm": "Wing Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 39,
+      "name": "Aydin Senkut",
+      "firm": "Felicis Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 40,
+      "name": "Ron Conway",
+      "firm": "SV Angel",
+      "year": 2015
+    },
+    {
+      "rank": 41,
+      "name": "Harry Weller",
+      "firm": "New Enterprise Associates",
+      "year": 2015
+    },
+    {
+      "rank": 42,
+      "name": "Navin Chaddha",
+      "firm": "Mayfield Fund",
+      "year": 2015
+    },
+    {
+      "rank": 43,
+      "name": "Hans Tung",
+      "firm": "GGV Capital",
+      "year": 2015
+    },
+    {
+      "rank": 44,
+      "name": "Brian Singerman",
+      "firm": "Founders Fund",
+      "year": 2015
+    },
+    {
+      "rank": 45,
+      "name": "Rob Hayes",
+      "firm": "First Round Capital",
+      "year": 2015
+    },
+    {
+      "rank": 46,
+      "name": "Lee Fixel",
+      "firm": "Tiger Global Management",
+      "year": 2015
+    },
+    {
+      "rank": 47,
+      "name": "Xiaojun Li",
+      "firm": "IDG Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 48,
+      "name": "Scott Shleifer",
+      "firm": "Tiger Global Management",
+      "year": 2015
+    },
+    {
+      "rank": 49,
+      "name": "Ann Lamont",
+      "firm": "Oak HC/FT",
+      "year": 2015
+    },
+    {
+      "rank": 50,
+      "name": "David Chao",
+      "firm": "DCM",
+      "year": 2015
+    },
+    {
+      "rank": 51,
+      "name": "Ryan Sweeney",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 52,
+      "name": "Michael Goguen",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 53,
+      "name": "Jonathan Silverstein",
+      "firm": "OrbiMed",
+      "year": 2015
+    },
+    {
+      "rank": 54,
+      "name": "Bryan Roberts",
+      "firm": "Venrock",
+      "year": 2015
+    },
+    {
+      "rank": 55,
+      "name": "Joel Cutler",
+      "firm": "General Catalyst Partners",
+      "year": 2015
+    },
+    {
+      "rank": 56,
+      "name": "Charles Moldow",
+      "firm": "Foundation Capital",
+      "year": 2015
+    },
+    {
+      "rank": 57,
+      "name": "Deven Parekh",
+      "firm": "Insight Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 58,
+      "name": "Neeraj Agrawal",
+      "firm": "Battery Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 59,
+      "name": "Bijan Sabet",
+      "firm": "Spark Capital",
+      "year": 2015
+    },
+    {
+      "rank": 60,
+      "name": "Randy Glein",
+      "firm": "Draper Fisher Jurvetson",
+      "year": 2015
+    },
+    {
+      "rank": 61,
+      "name": "Kui Zhou",
+      "firm": "Sequoia Capital China",
+      "year": 2015
+    },
+    {
+      "rank": 62,
+      "name": "Kevin Efrusy",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 63,
+      "name": "Matt Cohler",
+      "firm": "Benchmark",
+      "year": 2015
+    },
+    {
+      "rank": 64,
+      "name": "Ken Howery",
+      "firm": "Founders Fund",
+      "year": 2015
+    },
+    {
+      "rank": 65,
+      "name": "Klaus Hommels",
+      "firm": "Lakestar",
+      "year": 2015
+    },
+    {
+      "rank": 66,
+      "name": "Rich Wong",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 67,
+      "name": "Ping Li",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 68,
+      "name": "David Weiden",
+      "firm": "Khosla Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 69,
+      "name": "Anton Levy",
+      "firm": "General Atlantic",
+      "year": 2015
+    },
+    {
+      "rank": 70,
+      "name": "Mitch Lasky",
+      "firm": "Benchmark",
+      "year": 2015
+    },
+    {
+      "rank": 71,
+      "name": "Sandy Miller",
+      "firm": "Institutional Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 72,
+      "name": "George Zachary",
+      "firm": "Charles River Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 73,
+      "name": "David Cowan",
+      "firm": "Bessemer Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 74,
+      "name": "Richard Liu",
+      "firm": "Morningside Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 75,
+      "name": "George Bischof",
+      "firm": "Meritech Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 76,
+      "name": "Rob Ward",
+      "firm": "Meritech Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 77,
+      "name": "Josh Stein",
+      "firm": "Draper Fisher Jurvetson",
+      "year": 2015
+    },
+    {
+      "rank": 78,
+      "name": "Dennis Phelps",
+      "firm": "Institutional Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 79,
+      "name": "Bruce Golden",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 80,
+      "name": "Jim Tananbaum",
+      "firm": "Foresite Capital",
+      "year": 2015
+    },
+    {
+      "rank": 81,
+      "name": "Shervin Pishevar",
+      "firm": "Sherpa Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 82,
+      "name": "Jeff Jordan",
+      "firm": "Andreessen Horowitz",
+      "year": 2015
+    },
+    {
+      "rank": 83,
+      "name": "Bryan Schreier",
+      "firm": "Sequoia Capital",
+      "year": 2015
+    },
+    {
+      "rank": 84,
+      "name": "David Lee",
+      "firm": "SV Angel",
+      "year": 2015
+    },
+    {
+      "rank": 85,
+      "name": "Izhar Armony",
+      "firm": "Charles River Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 86,
+      "name": "Venky Ganesan",
+      "firm": "Menlo Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 87,
+      "name": "Suyan Zhang",
+      "firm": "IDG Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 88,
+      "name": "Andrew Braccia",
+      "firm": "Accel Partners",
+      "year": 2015
+    },
+    {
+      "rank": 89,
+      "name": "Carl Gordon",
+      "firm": "OrbiMed",
+      "year": 2015
+    },
+    {
+      "rank": 90,
+      "name": "Satish Dharmaraj",
+      "firm": "Redpoint Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 91,
+      "name": "Beth Seidenberg",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2015
+    },
+    {
+      "rank": 92,
+      "name": "Shawn Carolan",
+      "firm": "Menlo Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 93,
+      "name": "Peter Wagner",
+      "firm": "Wing Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 94,
+      "name": "Mamoon Hamid",
+      "firm": "The Social + Capital Partnership",
+      "year": 2015
+    },
+    {
+      "rank": 95,
+      "name": "Mike Volpi",
+      "firm": "Index Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 96,
+      "name": "Ben Nye",
+      "firm": "Bain Capital Ventures",
+      "year": 2015
+    },
+    {
+      "rank": 97,
+      "name": "Gordon Ritter",
+      "firm": "Emergence Capital Partners",
+      "year": 2015
+    },
+    {
+      "rank": 98,
+      "name": "Jeff Crowe",
+      "firm": "Norwest Venture Partners",
+      "year": 2015
+    },
+    {
+      "rank": 99,
+      "name": "Ted Schlein",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2015
+    },
+    {
+      "rank": 100,
+      "name": "Michael Dearing",
+      "firm": "Harrison Metal",
+      "year": 2015
+    }
+  ],
+  "2016": [
+    {
+      "rank": 1,
+      "name": "Jim Goetz",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 2,
+      "name": "Steve Anderson",
+      "firm": "Baseline Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 3,
+      "name": "Chris Sacca",
+      "firm": "Lowercase Capital",
+      "year": 2016
+    },
+    {
+      "rank": 4,
+      "name": "Peter Fenton",
+      "firm": "Benchmark Capital",
+      "year": 2016
+    },
+    {
+      "rank": 5,
+      "name": "Mary Meeker",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2016
+    },
+    {
+      "rank": 6,
+      "name": "Josh Kopelman",
+      "firm": "First Round Capital LLC",
+      "year": 2016
+    },
+    {
+      "rank": 7,
+      "name": "Neil Shen",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 8,
+      "name": "Bill Gurley",
+      "firm": "Benchmark Capital",
+      "year": 2016
+    },
+    {
+      "rank": 9,
+      "name": "Doug Leone",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 10,
+      "name": "Peter Thiel",
+      "firm": "Founders Fund",
+      "year": 2016
+    },
+    {
+      "rank": 11,
+      "name": "Jim Breyer",
+      "firm": "Accel/Breyer Capital",
+      "year": 2016
+    },
+    {
+      "rank": 12,
+      "name": "Paul Madera",
+      "firm": "Meritech Capital Partners",
+      "year": 2016
+    },
+    {
+      "rank": 13,
+      "name": "Sameer Gandhi",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 14,
+      "name": "Scott Sandell",
+      "firm": "New Enterprise Associates",
+      "year": 2016
+    },
+    {
+      "rank": 15,
+      "name": "Marc Andreessen",
+      "firm": "Andreessen Horowitz",
+      "year": 2016
+    },
+    {
+      "rank": 16,
+      "name": "Robert Nelsen",
+      "firm": "ARCH Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 17,
+      "name": "Yuri Milner",
+      "firm": "Digital Sky Technologies Ltd.",
+      "year": 2016
+    },
+    {
+      "rank": 18,
+      "name": "Reid Hoffman",
+      "firm": "Greylock Partners",
+      "year": 2016
+    },
+    {
+      "rank": 19,
+      "name": "Mike Maples",
+      "firm": "Floodgate",
+      "year": 2016
+    },
+    {
+      "rank": 20,
+      "name": "Carl Gordon",
+      "firm": "OrbiMed Advisors LLC",
+      "year": 2016
+    },
+    {
+      "rank": 21,
+      "name": "Hans Tung",
+      "firm": "GGV Capital",
+      "year": 2016
+    },
+    {
+      "rank": 22,
+      "name": "John Doerr",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2016
+    },
+    {
+      "rank": 23,
+      "name": "Jeremy Levine",
+      "firm": "Bessemer Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 24,
+      "name": "Danny Rimer",
+      "firm": "Index Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 25,
+      "name": "Neeraj Agrawal",
+      "firm": "Battery Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 26,
+      "name": "Jeffrey Jordan",
+      "firm": "Andreessen Horowitz",
+      "year": 2016
+    },
+    {
+      "rank": 27,
+      "name": "Rob Hayes",
+      "firm": "First Round Capital LLC",
+      "year": 2016
+    },
+    {
+      "rank": 28,
+      "name": "Sir Michael Moritz",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 29,
+      "name": "Fred Wilson",
+      "firm": "Union Square Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 30,
+      "name": "Kui Zhou",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 31,
+      "name": "David Sze",
+      "firm": "Greylock Partners",
+      "year": 2016
+    },
+    {
+      "rank": 32,
+      "name": "Xiaojun Li",
+      "firm": "IDG Capital Partners",
+      "year": 2016
+    },
+    {
+      "rank": 33,
+      "name": "Gaurav Garg",
+      "firm": "Wing Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 34,
+      "name": "Aneel Bhusri",
+      "firm": "Greylock Partners",
+      "year": 2016
+    },
+    {
+      "rank": 35,
+      "name": "Roelof Botha",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 36,
+      "name": "Brian Singerman",
+      "firm": "Founders Fund",
+      "year": 2016
+    },
+    {
+      "rank": 37,
+      "name": "Joel Cutler",
+      "firm": "General Catalyst Partners",
+      "year": 2016
+    },
+    {
+      "rank": 38,
+      "name": "JP Gan",
+      "firm": "Qiming Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 39,
+      "name": "Todd Chaffee",
+      "firm": "Institutional Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 40,
+      "name": "Jenny Lee",
+      "firm": "GGV Capital",
+      "year": 2016
+    },
+    {
+      "rank": 41,
+      "name": "Benjamin Horowitz",
+      "firm": "Andreessen Horowitz",
+      "year": 2016
+    },
+    {
+      "rank": 42,
+      "name": "Richard Wong",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 43,
+      "name": "Aydin Senkut",
+      "firm": "Felicis Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 44,
+      "name": "Quan Zhou",
+      "firm": "IDG Capital Partners",
+      "year": 2016
+    },
+    {
+      "rank": 45,
+      "name": "Alfred Lin",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 46,
+      "name": "Matt Cohler",
+      "firm": "Benchmark Capital",
+      "year": 2016
+    },
+    {
+      "rank": 47,
+      "name": "Navin Chaddha",
+      "firm": "Mayfield Fund",
+      "year": 2016
+    },
+    {
+      "rank": 48,
+      "name": "Bryan Roberts",
+      "firm": "Venrock",
+      "year": 2016
+    },
+    {
+      "rank": 49,
+      "name": "Ryan Sweeney",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 50,
+      "name": "Hurst Lin",
+      "firm": "DCM",
+      "year": 2016
+    },
+    {
+      "rank": 51,
+      "name": "George Zachary",
+      "firm": "CRV",
+      "year": 2016
+    },
+    {
+      "rank": 52,
+      "name": "Promod Haque",
+      "firm": "Norwest Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 53,
+      "name": "Salil Deshpande",
+      "firm": "Bain Capital Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 54,
+      "name": "Jim Tananbaum",
+      "firm": "Foresite Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 55,
+      "name": "Lee Fixel",
+      "firm": "Tiger Global Management LLC",
+      "year": 2016
+    },
+    {
+      "rank": 56,
+      "name": "Eric Paley",
+      "firm": "Founder Collective",
+      "year": 2016
+    },
+    {
+      "rank": 57,
+      "name": "Asheem Chandna",
+      "firm": "Greylock Partners",
+      "year": 2016
+    },
+    {
+      "rank": 58,
+      "name": "Andrew Braccia",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 59,
+      "name": "Mitch Lasky",
+      "firm": "Benchmark Capital",
+      "year": 2016
+    },
+    {
+      "rank": 60,
+      "name": "Bill Trenchard",
+      "firm": "First Round Capital LLC",
+      "year": 2016
+    },
+    {
+      "rank": 61,
+      "name": "David Chao",
+      "firm": "DCM",
+      "year": 2016
+    },
+    {
+      "rank": 62,
+      "name": "Steven Ji",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 63,
+      "name": "Jonathan Silverstein",
+      "firm": "OrbiMed Advisors LLC",
+      "year": 2016
+    },
+    {
+      "rank": 64,
+      "name": "Ping Li",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 65,
+      "name": "Allen Zhu",
+      "firm": "GSR Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 66,
+      "name": "Bijan Sabet",
+      "firm": "Spark Capital",
+      "year": 2016
+    },
+    {
+      "rank": 67,
+      "name": "Rebecca Lynn",
+      "firm": "Canvas Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 68,
+      "name": "Scott Shleifer",
+      "firm": "Tiger Global Management LLC",
+      "year": 2016
+    },
+    {
+      "rank": 69,
+      "name": "Deven Parekh",
+      "firm": "Insight Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 70,
+      "name": "Ron Conway",
+      "firm": "SV Angel",
+      "year": 2016
+    },
+    {
+      "rank": 71,
+      "name": "Jeff Crowe",
+      "firm": "Norwest Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 72,
+      "name": "Sandy Miller",
+      "firm": "Institutional Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 73,
+      "name": "Jeremy Liew",
+      "firm": "Lightspeed Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 74,
+      "name": "David Weiden",
+      "firm": "Khosla Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 75,
+      "name": "Bryan Schreier",
+      "firm": "Sequoia Capital",
+      "year": 2016
+    },
+    {
+      "rank": 76,
+      "name": "Mamoon Hamid",
+      "firm": "Social Capital",
+      "year": 2016
+    },
+    {
+      "rank": 77,
+      "name": "Jeff Clavier",
+      "firm": "SoftTech VC",
+      "year": 2016
+    },
+    {
+      "rank": 78,
+      "name": "Charles Moldow",
+      "firm": "Foundation Capital",
+      "year": 2016
+    },
+    {
+      "rank": 79,
+      "name": "Kevin Efrusy",
+      "firm": "Accel Partners",
+      "year": 2016
+    },
+    {
+      "rank": 80,
+      "name": "Ted Schlein",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2016
+    },
+    {
+      "rank": 81,
+      "name": "Ken Howery",
+      "firm": "Founders Fund",
+      "year": 2016
+    },
+    {
+      "rank": 82,
+      "name": "Ben Holmes",
+      "firm": "Index Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 83,
+      "name": "Peter Levine",
+      "firm": "Andreessen Horowitz",
+      "year": 2016
+    },
+    {
+      "rank": 84,
+      "name": "Anton Levy",
+      "firm": "General Atlantic",
+      "year": 2016
+    },
+    {
+      "rank": 85,
+      "name": "Forest Baskett",
+      "firm": "New Enterprise Associates",
+      "year": 2016
+    },
+    {
+      "rank": 86,
+      "name": "Shervin Pishevar",
+      "firm": "Sherpa Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 87,
+      "name": "Izhar Armony",
+      "firm": "CRV",
+      "year": 2016
+    },
+    {
+      "rank": 88,
+      "name": "Jeffrey Lieberman",
+      "firm": "Insight Venture Partners",
+      "year": 2016
+    },
+    {
+      "rank": 89,
+      "name": "Ben Nye",
+      "firm": "Bain Capital Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 90,
+      "name": "Richard Liu",
+      "firm": "Morningside Group",
+      "year": 2016
+    },
+    {
+      "rank": 91,
+      "name": "James Topper",
+      "firm": "Frazier Healthcare Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 92,
+      "name": "Theresia Gouw",
+      "firm": "Aspect Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 93,
+      "name": "Satish Dharmaraj",
+      "firm": "Redpoint Ventures",
+      "year": 2016
+    },
+    {
+      "rank": 94,
+      "name": "Bob (Xiaoping)",
+      "firm": "Xu Zhenfund",
+      "year": 2016
+    },
+    {
+      "rank": 95,
+      "name": "Harry Weller",
+      "firm": "New Enterprise Associates",
+      "year": 2016
+    },
+    {
+      "rank": 96,
+      "name": "Dave McClure",
+      "firm": "500 Startups",
+      "year": 2016
+    },
+    {
+      "rank": 97,
+      "name": "Beth Seidenberg",
+      "firm": "Kleiner Perkins Caufield & Byers",
+      "year": 2016
+    },
+    {
+      "rank": 98,
+      "name": "Stephen Jurvetson",
+      "firm": "Draper Fisher Jurvetson",
+      "year": 2016
+    },
+    {
+      "rank": 99,
+      "name": "Michael Dearing",
+      "firm": "Harrison Metal",
+      "year": 2016
+    },
+    {
+      "rank": 100,
+      "name": "Joe Lonsdale",
+      "firm": "Eight Partners",
+      "year": 2016
+    }
+  ],
+  "2017": [],
+  "2018": [],
+  "2019": [],
+  "2020": [],
+  "2021": [],
+  "2022": [],
+  "2023": [],
+  "2024": [
+    {
+      "rank": 1,
+      "name": "Alfred Lin",
+      "firm": "Sequoia",
+      "year": 2024
+    },
+    {
+      "rank": 2,
+      "name": "Micky Malka",
+      "firm": "Ribbit Capital",
+      "year": 2024
+    },
+    {
+      "rank": 3,
+      "name": "Neil Shen",
+      "firm": "HongShan",
+      "year": 2024
+    },
+    {
+      "rank": 4,
+      "name": "Navin Chaddha",
+      "firm": "Mayfield Fund",
+      "year": 2024
+    },
+    {
+      "rank": 5,
+      "name": "Satish Dharmaraj",
+      "firm": "Redpoint Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 6,
+      "name": "Chris Dixon",
+      "firm": "Andreessen Horowitz",
+      "year": 2024
+    },
+    {
+      "rank": 7,
+      "name": "Fred Wilson",
+      "firm": "Union Square Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 8,
+      "name": "Reid Hoffman",
+      "firm": "Greylock",
+      "year": 2024
+    },
+    {
+      "rank": 9,
+      "name": "Vinod Khosla",
+      "firm": "Khosla Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 10,
+      "name": "Hemant Taneja",
+      "firm": "General Catalyst",
+      "year": 2024
+    },
+    {
+      "rank": 11,
+      "name": "Roelof Botha",
+      "firm": "Sequoia",
+      "year": 2024
+    },
+    {
+      "rank": 12,
+      "name": "Peter Thiel",
+      "firm": "Founders Fund",
+      "year": 2024
+    },
+    {
+      "rank": 13,
+      "name": "Richard Liu",
+      "firm": "5Y Capital",
+      "year": 2024
+    },
+    {
+      "rank": 14,
+      "name": "Randy Glein",
+      "firm": "DFJ Growth",
+      "year": 2024
+    },
+    {
+      "rank": 15,
+      "name": "David Frankel",
+      "firm": "Founder Collective",
+      "year": 2024
+    },
+    {
+      "rank": 16,
+      "name": "Eric Vishria",
+      "firm": "Benchmark",
+      "year": 2024
+    },
+    {
+      "rank": 17,
+      "name": "Mike Speiser",
+      "firm": "Sutter Hill Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 18,
+      "name": "Luciana Lixandru",
+      "firm": "Sequoia",
+      "year": 2024
+    },
+    {
+      "rank": 19,
+      "name": "Peter Fenton",
+      "firm": "Benchmark",
+      "year": 2024
+    },
+    {
+      "rank": 20,
+      "name": "Ben Sun",
+      "firm": "Primary Venture Partners",
+      "year": 2024
+    },
+    {
+      "rank": 21,
+      "name": "Barry Schuler",
+      "firm": "DFJ Growth",
+      "year": 2024
+    },
+    {
+      "rank": 22,
+      "name": "Douglas Leone",
+      "firm": "Sequoia",
+      "year": 2024
+    },
+    {
+      "rank": 23,
+      "name": "Rick Heitzmann",
+      "firm": "FirstMark",
+      "year": 2024
+    },
+    {
+      "rank": 24,
+      "name": "Murat Bicer",
+      "firm": "CRV",
+      "year": 2024
+    },
+    {
+      "rank": 25,
+      "name": "Marc Stad",
+      "firm": "Dragoneer Investment Group",
+      "year": 2024
+    },
+    {
+      "rank": 26,
+      "name": "Keith Rabois",
+      "firm": "Khosla Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 27,
+      "name": "Saar Gur",
+      "firm": "CRV",
+      "year": 2024
+    },
+    {
+      "rank": 28,
+      "name": "Pejman Nozad",
+      "firm": "Pear Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 29,
+      "name": "Fisher Zhang",
+      "firm": "5Y Capital",
+      "year": 2024
+    },
+    {
+      "rank": 30,
+      "name": "Avi Eyal",
+      "firm": "Entr\u00e9e Capital",
+      "year": 2024
+    },
+    {
+      "rank": 31,
+      "name": "Mar Hershenson",
+      "firm": "Pear Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 32,
+      "name": "Hurst Lin",
+      "firm": "DCM",
+      "year": 2024
+    },
+    {
+      "rank": 33,
+      "name": "Mike Volpi",
+      "firm": "Index Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 34,
+      "name": "Sameer Gandhi",
+      "firm": "Accel",
+      "year": 2024
+    },
+    {
+      "rank": 35,
+      "name": "Yi Cao",
+      "firm": "Source Code Capital",
+      "year": 2024
+    },
+    {
+      "rank": 36,
+      "name": "Marc Andreessen",
+      "firm": "Andreessen Horowitz",
+      "year": 2024
+    },
+    {
+      "rank": 37,
+      "name": "Ben Horowitz",
+      "firm": "Andreessen Horowitz",
+      "year": 2024
+    },
+    {
+      "rank": 38,
+      "name": "Andrew Braccia",
+      "firm": "Accel",
+      "year": 2024
+    },
+    {
+      "rank": 39,
+      "name": "Lee Fixel",
+      "firm": "Addition",
+      "year": 2024
+    },
+    {
+      "rank": 40,
+      "name": "Nisa Leung",
+      "firm": "Qiming Venture Partners",
+      "year": 2024
+    },
+    {
+      "rank": 41,
+      "name": "Tuck Lye",
+      "firm": "Koh Shunwei",
+      "year": 2024
+    },
+    {
+      "rank": 42,
+      "name": "Saurabh Gupta",
+      "firm": "DST Global",
+      "year": 2024
+    },
+    {
+      "rank": 43,
+      "name": "Steve Jang",
+      "firm": "Kindred Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 44,
+      "name": "Jixun Foo",
+      "firm": "Granite Asia",
+      "year": 2024
+    },
+    {
+      "rank": 45,
+      "name": "Koichiro Nakamura",
+      "firm": "Sozo Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 46,
+      "name": "Jenny Lee",
+      "firm": "Granite Asia",
+      "year": 2024
+    },
+    {
+      "rank": 47,
+      "name": "Nicolas Szekasy",
+      "firm": "Kaszek",
+      "year": 2024
+    },
+    {
+      "rank": 48,
+      "name": "Shardul Shah",
+      "firm": "Index Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 49,
+      "name": "Mary Meeker",
+      "firm": "Bond Capital",
+      "year": 2024
+    },
+    {
+      "rank": 50,
+      "name": "Nigel Morris",
+      "firm": "QED Investors",
+      "year": 2024
+    },
+    {
+      "rank": 51,
+      "name": "Pawel Chudzinski",
+      "firm": "Point Nine",
+      "year": 2024
+    },
+    {
+      "rank": 52,
+      "name": "David Su",
+      "firm": "Matrix Partners China",
+      "year": 2024
+    },
+    {
+      "rank": 53,
+      "name": "Ann Miura-Ko",
+      "firm": "Floodgate",
+      "year": 2024
+    },
+    {
+      "rank": 54,
+      "name": "Neil Mehta",
+      "firm": "Greenoaks",
+      "year": 2024
+    },
+    {
+      "rank": 55,
+      "name": "David George",
+      "firm": "Andreessen Horowitz",
+      "year": 2024
+    },
+    {
+      "rank": 56,
+      "name": "Elwin Yuan",
+      "firm": "5Y Capital",
+      "year": 2024
+    },
+    {
+      "rank": 57,
+      "name": "Scott Raney",
+      "firm": "Redpoint",
+      "year": 2024
+    },
+    {
+      "rank": 58,
+      "name": "Hans Tung",
+      "firm": "Notable Capital",
+      "year": 2024
+    },
+    {
+      "rank": 59,
+      "name": "Jan Hammer",
+      "firm": "Index Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 60,
+      "name": "Allen Zhu",
+      "firm": "GSR Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 61,
+      "name": "Max Gazor",
+      "firm": "CRV",
+      "year": 2024
+    },
+    {
+      "rank": 62,
+      "name": "Mamoon Hamid",
+      "firm": "Kleiner Perkins",
+      "year": 2024
+    },
+    {
+      "rank": 63,
+      "name": "Anna Fang",
+      "firm": "ZhenFund",
+      "year": 2024
+    },
+    {
+      "rank": 64,
+      "name": "Scott Sandell",
+      "firm": "New Enterprise Associates",
+      "year": 2024
+    },
+    {
+      "rank": 65,
+      "name": "Martin Mignot",
+      "firm": "Index Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 66,
+      "name": "Kirsten Green",
+      "firm": "Forerunner",
+      "year": 2024
+    },
+    {
+      "rank": 67,
+      "name": "David B.",
+      "firm": "Singer Maverick Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 68,
+      "name": "Lauren Kolodny",
+      "firm": "Acrew Capital",
+      "year": 2024
+    },
+    {
+      "rank": 69,
+      "name": "Danny Rimer",
+      "firm": "Index Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 70,
+      "name": "Tom Stafford",
+      "firm": "DST Global",
+      "year": 2024
+    },
+    {
+      "rank": 71,
+      "name": "Ashvin Bachireddy",
+      "firm": "SV Angel",
+      "year": 2024
+    },
+    {
+      "rank": 72,
+      "name": "Philippe Botteri",
+      "firm": "Accel",
+      "year": 2024
+    },
+    {
+      "rank": 73,
+      "name": "Anton Levy",
+      "firm": "General Atlantic",
+      "year": 2024
+    },
+    {
+      "rank": 74,
+      "name": "Chetan Puttagunta",
+      "firm": "Benchmark",
+      "year": 2024
+    },
+    {
+      "rank": 75,
+      "name": "Shawn Carolan",
+      "firm": "Menlo Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 76,
+      "name": "John Lindfors",
+      "firm": "DST Global",
+      "year": 2024
+    },
+    {
+      "rank": 77,
+      "name": "Frank Rotman",
+      "firm": "QED Investors",
+      "year": 2024
+    },
+    {
+      "rank": 78,
+      "name": "Santi Subotovsky",
+      "firm": "Emergence Capital Partners",
+      "year": 2024
+    },
+    {
+      "rank": 79,
+      "name": "Salil Deshpande",
+      "firm": "Uncorrelated",
+      "year": 2024
+    },
+    {
+      "rank": 80,
+      "name": "Matt Witheiler",
+      "firm": "Wellington Management",
+      "year": 2024
+    },
+    {
+      "rank": 81,
+      "name": "Pat Grady",
+      "firm": "Sequoia",
+      "year": 2024
+    },
+    {
+      "rank": 82,
+      "name": "Brian Singerman",
+      "firm": "Founders Fund",
+      "year": 2024
+    },
+    {
+      "rank": 83,
+      "name": "Rahul Mehta",
+      "firm": "DST Global",
+      "year": 2024
+    },
+    {
+      "rank": 84,
+      "name": "Xiaojun Li",
+      "firm": "IDG Capital",
+      "year": 2024
+    },
+    {
+      "rank": 85,
+      "name": "Topher Conway",
+      "firm": "SV Angel",
+      "year": 2024
+    },
+    {
+      "rank": 86,
+      "name": "Annie Lamont",
+      "firm": "Oak HC/FT",
+      "year": 2024
+    },
+    {
+      "rank": 87,
+      "name": "Zhen Zhang",
+      "firm": "Gaorong Capital",
+      "year": 2024
+    },
+    {
+      "rank": 88,
+      "name": "Aydin Senkut",
+      "firm": "Felicis Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 89,
+      "name": "Reshma Sohoni",
+      "firm": "Seedcamp",
+      "year": 2024
+    },
+    {
+      "rank": 90,
+      "name": "Elliot Geidt",
+      "firm": "Redpoint",
+      "year": 2024
+    },
+    {
+      "rank": 91,
+      "name": "Trae Stephens",
+      "firm": "Founders Fund",
+      "year": 2024
+    },
+    {
+      "rank": 92,
+      "name": "Robert Nelsen",
+      "firm": "ARCH Venture Partners",
+      "year": 2024
+    },
+    {
+      "rank": 93,
+      "name": "Kevin Spain",
+      "firm": "Emergence Capital Partners",
+      "year": 2024
+    },
+    {
+      "rank": 94,
+      "name": "Laurel Bowden",
+      "firm": "83North",
+      "year": 2024
+    },
+    {
+      "rank": 95,
+      "name": "Justin Niu",
+      "firm": "IDG Capital",
+      "year": 2024
+    },
+    {
+      "rank": 96,
+      "name": "Adayemi Ajao",
+      "firm": "Base10 Partners",
+      "year": 2024
+    },
+    {
+      "rank": 97,
+      "name": "Jeremy Philips",
+      "firm": "Spark Capital",
+      "year": 2024
+    },
+    {
+      "rank": 98,
+      "name": "Wesley Chan",
+      "firm": "FPV Ventures",
+      "year": 2024
+    },
+    {
+      "rank": 99,
+      "name": "Annabelle Yu",
+      "firm": "Long BAI Capital",
+      "year": 2024
+    },
+    {
+      "rank": 100,
+      "name": "Roger Lee",
+      "firm": "Battery Ventures",
+      "year": 2024
+    }
+  ],
+  "2025": []
+}
