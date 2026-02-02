@@ -193,10 +193,6 @@ function App() {
                 <span className="font-medium text-gray-900">{stats.totalInvestors}</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-gray-500">Years tracked</span>
-                <span className="font-medium text-gray-900">{stats.totalYears}</span>
-              </div>
-              <div className="flex justify-between text-sm">
                 <span className="text-gray-500">Firms</span>
                 <span className="font-medium text-gray-900">{stats.totalFirms}</span>
               </div>
